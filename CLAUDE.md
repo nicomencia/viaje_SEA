@@ -27,6 +27,11 @@ Nico y su pareja se van unos once meses por Asia, del 21 de enero al 20 de dicie
 | `presupuesto-asia.xlsx` | Presupuesto de los dos |
 | `scripts/sort_equipaje.py` | Ordena y renumera la lista de equipaje |
 | `archivo/` | Material antiguo: el primer itinerario y el script que generó el plan WH desde el de respaldo. Ya no se usan |
+| `notas/seguro.md` | El seguro: la decisión (True Traveller + Extreme), qué cubre y qué no, el seguro de moto aparte y lo descartado |
+| `notas/telefono-y-dinero.md` | Móvil, número español (Digi), datos por país, cuentas y tarjetas, cajeros por país, suscripciones y el bloque de enero de Vodafone |
+| `notas/contexto.md` | Cómo viajamos, ella, él, la gente en el camino, la casa mientras estamos fuera y lo que queda sin decidir |
+| `notas/historia.md` | Cómo ha ido cambiando el plan y qué se descartó |
+| `externos/` | Copias en markdown de los dos Claude Docs (tareas y Reyes). El que vale es el Doc |
 
 Los HTML son autocontenidos: estilos y scripts en el mismo archivo, sin enlaces entre ellos.
 
@@ -45,10 +50,18 @@ Los HTML son autocontenidos: estilos y scripts en el mismo archivo, sin enlaces 
 
 ## Fuera del repo
 
+- **El plan principal está publicado como página pública**: https://claude.ai/artifact/S8C9qAuzRqf3b7q1WyLEHg (artefacto `cb758bb3-8ab1-4d72-b78c-78ab4a189833`, compartido con todo el que tenga el enlace). **Cada vez que cambie `docs/viaje-asia-wh.html`, se republica** con `publish_files` para que la página no se quede atrás. En una página pública no van datos personales de más (exámenes, dinero de cada uno, etc.).
+
 - **Lista de tareas antes del viaje**: Claude Doc "Antes del viaje — tareas por fecha", https://claude.ai/artifact/PJfrhtHeKNZrm9FZHQE6Hr (project `b4a0a41d-808a-469c-af58-e995d5bd2efd`, nodo `fcd2b976-17cc`).
 - **Lista de Reyes** (regalos para el viaje): Claude Doc, https://claude.ai/artifact/TTMxrCeemuB1o9R6ecHBTU (project `d63bdcad-ca18-4009-9dce-ec246b5f5477`, archivo `8658c7fe-46df`, nodo `9c3940fc-8fa7`). El PDF se exporta del doc en A4.
 - **No se suben al repo** documentos con números de pasaporte u otros datos de identidad, como las tarjetas de llegada de China o los resguardos de visados.
+- **Al cambiar uno de los Docs**, rehacer su copia en `externos/` (exportar a markdown y guardar con la cabecera).
 
 ## El plan principal, en corto
 
 Filipinas 23 ene–6 mar · Taiwán 6–22 mar · Japón 22 mar–15 jun (granja en Yamanashi 17 abr–13 may; Hokkaido en coche) · Mongolia 16 jun–15 jul (motos, Naadam; **el tren a China sale la noche del 14** para salir el día 30 de la exención) · China, Gansu y Qinghai 15 jul–14 ago (exención de 30 días, prorrogada hasta el 31 dic 2028) · Borneo/Sabah 15 ago–8 sep · Vietnam norte 9 sep–10 oct (dos 50 cc) · Yunnan 11 oct–9 nov (la última semana en Pu'er, por el café) · Tailandia 10 nov–20 dic.
+
+## Pendiente de redactar
+
+- **Anexo C** de la working holiday (el plan de viaje mes a mes, a partir del plan principal) y **las dos cartas de motivación**, una distinta para cada uno. La cita es el 23 de diciembre.
+- **El correo a HC Travel** para el seguro de moto (ver `notas/seguro.md`).
