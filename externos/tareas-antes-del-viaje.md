@@ -10,7 +10,7 @@ Todo lo que hay que hacer antes de volar el 21 de enero, ordenado por fecha lím
 
 Lo más urgente es la médica: de esa cita salen el certificado de la working holiday y las dos vacunas que faltan.
 
-- [ ] **Cita con la médica de cabecera, los dos**, para un día a partir del 2 de diciembre: encefalitis japonesa, tifoidea en pastillas, la medicación de la malaria y el certificado médico de la working holiday.
+- [ ] **Cita con la médica de cabecera, los dos**, el lunes 14 de diciembre a las 11:10: encefalitis japonesa, tifoidea en pastillas, la medicación de la malaria y el certificado médico de la working holiday.
 - [x] **Rabia, 2.ª dosis (23 de noviembre)**, llevando la cartilla para comprobar la hepatitis B.
 - [ ] **Correo a la embajada de Japón** (workingholiday@md.mofa.go.jp) con las dudas: qué fecha de viaje cuenta, fecha de emisión, cuenta conjunta, si la reserva de vuelo cuenta como billete, si otra persona puede recoger el pasaporte, la foto y el idioma.
 - [ ] **Descargar de la web de la embajada** la lista de verificación y los anexos A, B, C y D.
@@ -24,7 +24,7 @@ Lo más urgente es la médica: de esa cita salen el certificado de la working ho
 El certificado del banco tiene que estar emitido en los 15 días antes de la cita, así que se pide entre el 8 y el 22. El dinero solo tiene que estar el día que se pide.
 
 - [ ] **4.000 € en una cuenta a nombre de cada uno.** Si el fondo común está en una sola cuenta, pasar lo necesario antes de pedir el certificado. En el correo a la embajada, confirmar que basta con el saldo y no piden movimientos.
-- [ ] **Cita con la médica (desde el 2):** encefalitis japonesa 1.ª dosis, tifoidea y certificado médico, fechado y sellado. Pauta de la encefalitis de 7 días. Preguntarle cuántas pastillas de malaria hacen falta para Palawan y Sabah, y si conviene llevar acetazolamida para la altura de Qinghai y Yubeng.
+- [ ] **Cita con la médica (lunes 14, 11:10):** encefalitis japonesa 1.ª dosis, tifoidea y certificado médico, fechado y sellado. Pauta de la encefalitis de 7 días. Preguntarle cuántas pastillas de malaria hacen falta para Palawan y Sabah, y si conviene llevar acetazolamida para la altura de Qinghai y Yubeng.
 - [ ] **Fotos de visado, una cada uno:** color, fondo blanco, 35 × 45 mm, papel brillante, de menos de seis meses.
 
 ## Diciembre, antes de la cita del 23
