@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vacunas — un año por Asia</title>
+<style>
+  :root{
+    --ink:#0C1B2A; --ink2:#122435; --bone:#ECE4D2; --dim:#93A6B6;
+    --buoy:#E4573D; --sea:#6FC0B4; --rule:rgba(236,228,210,.14);
+    --display:'Palatino Linotype','Book Antiqua',Palatino,'Iowan Old Style',Georgia,serif;
+    --body:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',sans-serif;
+    --mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--ink);color:var(--bone);font-family:var(--body);
+    font-size:16px;line-height:1.62;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:680px;margin:0 auto;padding:0 20px 80px}
+  header{padding:56px 0 34px;border-bottom:1px solid var(--rule)}
+  .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--buoy);margin:0 0 18px}
+  h1{font-family:var(--display);font-weight:400;font-size:clamp(32px,8vw,46px);
+    line-height:1.08;margin:0 0 18px;letter-spacing:-.01em}
+  .lede{font-size:17px;margin:0 0 12px}
+  .lede.b{color:var(--dim)}
+  section{padding:38px 0;border-bottom:1px solid var(--rule)}
+  section:last-child{border-bottom:none}
+  h2{font-family:var(--display);font-weight:400;font-size:clamp(24px,6vw,30px);
+    line-height:1.15;margin:0 0 16px}
+  h3{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--sea);margin:26px 0 10px}
+  p{margin:0 0 14px}
+
+  .urgent{background:var(--buoy);color:#0C1B2A;border-radius:2px;padding:20px 22px;margin:24px 0}
+  .urgent p{margin:0 0 8px;font-weight:600}
+  .urgent p:last-child{margin:0;font-weight:400;font-size:15px}
+  .urgent .big{font-family:var(--display);font-size:24px;font-weight:400;line-height:1.2}
+
+  table{width:100%;border-collapse:collapse;margin:8px 0 6px;font-size:15px}
+  td{padding:15px 0;border-top:1px solid var(--rule);vertical-align:top}
+  tr:first-child td{border-top:none}
+  .c{width:104px;padding-right:14px}
+  .name{font-family:var(--display);font-size:19px;display:block;margin-bottom:3px}
+  .tag{font-family:var(--mono);font-size:10px;letter-spacing:.13em;text-transform:uppercase;
+    display:inline-block;padding:3px 7px;border-radius:2px}
+  .t-si{background:var(--buoy);color:#0C1B2A;font-weight:700}
+  .t-quiza{background:rgba(228,87,61,.25);color:var(--buoy)}
+  .t-base{background:rgba(111,192,180,.18);color:var(--sea)}
+  .t-rut{background:rgba(236,228,210,.1);color:var(--dim)}
+  .t-ok{background:var(--sea);color:#0C1B2A;font-weight:700}
+  @media(max-width:520px){
+    td{display:block;border-top:none;padding:4px 0}
+    tr{display:block;border-top:1px solid var(--rule);padding:15px 0}
+    tr:first-child{border-top:none}
+    .c{width:auto;padding-right:0}
+  }
+
+  .cal{background:var(--ink2);border-radius:2px;padding:20px 22px;margin:18px 0}
+  .cal h3{margin-top:0}
+  .step{display:flex;gap:14px;padding:9px 0;border-top:1px solid var(--rule)}
+  .step:first-of-type{border-top:none}
+  .date{font-family:var(--mono);font-size:11px;color:var(--buoy);letter-spacing:.06em;
+    flex:none;width:88px;padding-top:3px}
+  .what{flex:1;font-size:15px}
+  .cal.alt .date{color:var(--sea)}
+  .done .what{color:var(--dim)}
+  .done .date{color:var(--sea)}
+
+  .note{font-size:15px;color:var(--dim);border-left:2px solid var(--rule);
+    padding-left:14px;margin:18px 0}
+  .note b{color:var(--bone);font-weight:600}
+  .pick{border-left-color:var(--buoy)}
+  .warn{border-left-color:var(--buoy)}
+  ul{margin:0;padding-left:20px}
+  li{margin-bottom:9px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="eyebrow">Un año por Asia · salida 21 de enero</p>
+  <h1>Vacunas</h1>
+  <p class="lede">El calendario real, después de la consulta del 19 de octubre. Ninguna es obligatoria para entrar en los ocho países: todas son recomendaciones del centro de vacunación internacional según itinerario y duración.</p>
+  <p class="lede b">Ya está todo decidido. Queda la médica de cabecera esta semana, para la encefalitis japonesa, la tifoidea y la malaria, y la segunda del dengue el 19 de enero. No nos ponemos nada más.</p>
+</header>
+
+<section>
+  <div class="urgent">
+    <p class="big">Lo único sin cerrar: la médica de cabecera.</p>
+    <p>Encefalitis japonesa y fiebre tifoidea las receta la médica de cabecera —la encefalitis se compra luego en farmacia y no está financiada—, y la encefalitis necesita dos dosis separadas. Si la cita se va a enero, no da tiempo. Pedirla ahora.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Dónde estamos</h2>
+
+  <table>
+    <tr>
+      <td class="c"><span class="tag t-ok">Puesta</span></td>
+      <td>
+        <span class="name">Dengue · 1.ª dosis · 19 de octubre</span>
+        <p>Qdenga, pauta de dos dosis separadas tres meses. La segunda cae el <b>19 de enero</b>. No es opcional: con una sola dosis la pauta queda incompleta.</p>
+        <p>Es la única vacuna <b>atenuada viva</b> de todas las del viaje. Eso importa para una cosa concreta: si apareciera cualquier otra vacuna viva por el camino, o va el mismo día o con cuatro semanas de separación.</p>
+      </td>
+    </tr>
+    <tr>
+      <td class="c"><span class="tag t-ok">Puesta</span></td>
+      <td>
+        <span class="name">Hepatitis A · 1.ª dosis · 19 de octubre</span>
+        <p>Una sola dosis ya protege alrededor de un año, así que cubre el viaje entero. <b>La segunda no la vamos a poner durante el viaje.</b> Es la que da protección de veinte años o más, y el intervalo admite retraso: si se quiere, se puede poner a la vuelta.</p>
+      </td>
+    </tr>
+    <tr>
+      <td class="c"><span class="tag t-ok">Puesta</span></td>
+      <td>
+        <span class="name">Rabia · preexposición · 2 dosis · 16 y 23 de noviembre</span>
+        <p>Días 0 y 7. <b>Dos dosis, no tres</b> — la pauta corta que la OMS avala desde 2018 y que es hoy el estándar para viajeros. La versión anterior de este documento decía tres; estaba desactualizada.</p>
+        <p>El argumento sigue siendo el mismo y es el más sólido de toda la lista: la preexposición <b>elimina la necesidad de inmunoglobulina</b>, que es exactamente lo que no vas a encontrar a 300 km de Ulán Bator. Si hay mordedura, bastan dos dosis de refuerzo en días 0 y 3, y eso sí se consigue en cualquier hospital de ciudad.</p>
+        <p>Riesgo real, no teórico: en torno al 0,4 % de los viajeros sufre una mordedura de riesgo por cada mes en país endémico. Con once meses son un 4-5 % acumulado. Perros en el 55 % de los casos, gatos en el 25 %, monos en el 15 %.</p>
+        <p class="note"><b>El brazo de la rabia molesta unos días.</b> No la pongas la víspera de algo que necesite el hombro.</p>
+      </td>
+    </tr>
+    <tr>
+      <td class="c"><span class="tag t-si">Diciembre</span></td>
+      <td>
+        <span class="name">Encefalitis japonesa · 2 dosis</span>
+        <p>Por la médica de cabecera, que se pide esta semana: ella receta, se compra en farmacia y no está financiada. Dos dosis con la <b>pauta rápida de 7 días</b>, la que nos indicaron: la segunda, una semana después de la primera. Cabe de sobra en diciembre.</p>
+        <p>Diciembre y no antes porque protege alrededor de un año: puesta en octubre caducaría estando en Yunnan, puesta en diciembre cubre hasta Tailandia.</p>
+        <p><b>Y no va de Japón.</b> Japón es hoy de los países con menos incidencia porque vacuna a su población. En el plan principal el riesgo está en Filipinas al principio y, sobre todo, en el norte de Vietnam en septiembre, entre arrozales y en plena temporada, y en el campo chino en verano. Puesta en diciembre, cubre todo eso.</p>
+      </td>
+    </tr>
+    <tr>
+      <td class="c"><span class="tag t-si">Diciembre</span></td>
+      <td>
+        <span class="name">Fiebre tifoidea · oral</span>
+        <p>También por la médica, en pastillas. Son cápsulas en días alternos, y tienen manías: <b>se guardan en la nevera</b>, se toman en ayunas con agua fría —nunca caliente, que mata la bacteria atenuada— y hay que completar la pauta entera.</p>
+        <p>La regla que importa: es una vacuna viva, así que <b>no sirve si se toma junto con antibióticos o con la profilaxis de la malaria</b>. Hay que terminarla al menos tres días antes de empezar cualquiera de las dos. En diciembre no hay conflicto —la malaria no entra hasta Palawan en febrero—, pero conviene saberlo.</p>
+      </td>
+    </tr>
+    <tr>
+      <td class="c"><span class="tag t-si">19 enero</span></td>
+      <td>
+        <span class="name">Dengue · 2.ª dosis</span>
+        <p>Tres meses después de la primera, y dos días antes de volar.</p>
+        <p><b>Las fechas encajan</b>, que era la duda. Lo único a tener en cuenta es que la protección no es instantánea: tarda semanas en desarrollarse, así que las primeras semanas en Filipinas se pasan con la inmunidad todavía subiendo. No cambia nada del plan — significa repelente igual de en serio en enero y febrero.</p>
+      </td>
+    </tr>
+  </table>
+</section>
+
+<section>
+  <h2>Lo que se cayó de la lista</h2>
+
+  <p><b>Hepatitis B.</b> No la ponen. Lo más probable es que ya la tengas del calendario infantil — España vacuna a todos los nacidos desde principios de los noventa. <b>Lleva la cartilla a la cita de noviembre</b> para confirmarlo; si no aparece, se puede comprobar con una analítica de anticuerpos antes de salir.</p>
+
+  <p><b>La tercera dosis de rabia.</b> Ya no es la pauta vigente. Dos dosis de preexposición más dos de refuerzo si hay mordedura es el esquema actual.</p>
+
+  <p><b>El Twinrix combinado.</b> Al no hacer falta la hepatitis B, se va directo a hepatitis A sola. Menos pinchazos, menos dinero y una pauta más simple.</p>
+</section>
+
+<section>
+  <h2>El calendario</h2>
+
+  <div class="cal">
+    <h3>Hecho</h3>
+    <div class="step done"><div class="date">19 OCT</div><div class="what">Dengue 1.ª y hepatitis A 1.ª</div></div>
+    <div class="step done"><div class="date">16 Y 23 NOV</div><div class="what">Rabia, las dos dosis</div></div>
+  </div>
+
+  <div class="cal">
+    <h3>Lo que queda antes de salir</h3>
+    <div class="step"><div class="date">ESTA SEMANA</div><div class="what">Pedir cita con la médica de cabecera: encefalitis japonesa, tifoidea, la medicación de la malaria y, de paso, el certificado médico de la working holiday, que tiene que ser del 2 de diciembre en adelante</div></div>
+    <div class="step"><div class="date">1.ª QUINCENA DIC</div><div class="what">Encefalitis japonesa 1.ª y arranque de la tifoidea oral</div></div>
+    <div class="step"><div class="date">DIC</div><div class="what">Encefalitis japonesa 2.ª, una semana después de la primera</div></div>
+    <div class="step"><div class="date">19 ENE</div><div class="what">Dengue 2.ª, dos días antes de volar</div></div>
+    <div class="step"><div class="date">21 ENE</div><div class="what">Salida</div></div>
+  </div>
+
+  <div class="cal alt">
+    <h3>Durante el viaje</h3>
+    <div class="step"><div class="date">FEB</div><div class="what">Profilaxis de malaria en Palawan — Coron y El Nido</div></div>
+    <div class="step"><div class="date">MED. AGO</div><div class="what">Profilaxis de malaria en el interior de Sabah — Kinabatangan y Danum Valley, del 22 de agosto al 4 de septiembre</div></div>
+  </div>
+
+  <p class="note pick"><b>El cuello de botella es diciembre</b>, no noviembre. La rabia ya está puesta y la encefalitis japonesa necesita dos dosis con una semana de separación, más el tiempo de conseguir la receta y comprarla en farmacia. Todo lo demás está encarrilado.</p>
+</section>
+
+<section>
+  <h2>Malaria</h2>
+  <p>La receta la da la médica de cabecera, pero <b>no se toma de forma continua</b>. Solo en las dos zonas del itinerario con riesgo real: <b>Palawan</b> —donde caen Coron y El Nido— y el <b>interior de Sabah</b>, con Danum Valley y el Kinabatangan. El resto del viaje es riesgo bajo o nulo, incluidos Mongolia, Japón, Taiwán y Yunnan.</p>
+  <p>Hay que mirar la web que nos dan antes de cada zona, porque la indicación se actualiza. La pauta típica empieza unos días antes de entrar y se mantiene un tiempo después de salir, así que no vale cogerla el mismo día.</p>
+  <p class="note"><b>Y lo que de verdad funciona</b> no es la pastilla, es no dejarse picar: el Autan de DEET al 50 %, manga larga al atardecer y mosquitera donde no haya aire acondicionado. La profilaxis es la segunda línea, no la primera. Lo mismo vale para el dengue, que no tiene profilaxis ninguna.</p>
+  <p class="note"><b>Garrapatas en el norte de Mongolia.</b> Hay encefalitis por garrapatas en las provincias de Selenge y Bulgan, y pasamos por Bulgan en julio. Sin vacuna, la prevención es la de siempre: repelente, pantalón largo en el bosque, revisarse al final del día, y lácteos hervidos mejor que el <i>airag</i>, porque también se transmite por leche sin hervir.</p>
+</section>
+
+<section>
+  <h2>¿Tantas a la vez?</h2>
+  <p>Sí, y es práctica estándar en medicina del viajero. Rabia, hepatitis A y encefalitis japonesa son vacunas inactivadas: no compiten entre sí, se ponen el mismo día o con cualquier intervalo, en brazos distintos. Hay estudios de esta combinación concreta sin interferencia en la respuesta inmunitaria ni en el perfil de seguridad.</p>
+  <p>Lo que sí se nota es el efecto acumulado: brazos doloridos, cansancio y a veces febrícula al día siguiente. Molesto, no preocupante.</p>
+  <p><b>El bloqueo verdadero no es inmunológico, es de agenda.</b> El dengue necesita sus tres meses y la encefalitis japonesa sus semanas, y eso no se comprime.</p>
+</section>
+
+<section>
+  <h2>Qué preguntar a la médica de cabecera</h2>
+  <ul>
+        <li>Si recomiendan algo para la <b>altura</b>: el lago Qinghai está a 3.200 m, y Deqin y Yubeng llegan a 3.900.</li>
+    <li>El <b>antibiótico de viaje</b> recetado para el botiquín, y a partir de qué síntomas usarlo.</li>
+    <li>La <b>medicación de la malaria</b>: cuántas pastillas para Palawan en febrero y Sabah a finales de agosto, y cuánto antes y después de cada zona.</li>
+    <li>El <b>certificado médico de la working holiday</b>, si la cita cae del 2 de diciembre en adelante.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Cuánto cuesta</h2>
+  <p>Entre los dos, el total del bloque ronda los <b>800-1.100 €</b>, bastante menos de lo previsto al caerse la hepatitis B y la tercera dosis de rabia. Nada de esto está financiado salvo lo que entre por la seguridad social.</p>
+  <p>Lo que queda por pagar es la encefalitis japonesa de diciembre, que es la cara de todas, y la tifoidea y la malaria, en farmacia. Va fuera del presupuesto del viaje porque se paga antes de salir.</p>
+</section>
+
+<section>
+  <h2>Lo obligatorio</h2>
+  <p><b>Sigue siendo nada.</b> La única vacuna exigida por ley es la fiebre amarilla, y solo llegando desde un país endémico de África o Sudamérica. Saliendo de España y moviéndonos dentro de Asia, ninguno de los ocho la pide.</p>
+  <p class="note"><b>Llevad las dos cartillas de vacunación internacional</b> en el equipaje de mano, fotografiadas también en el móvil. En Filipinas y en China las han pedido en algún momento, y la de la rabia hay que enseñarla sí o sí si alguna vez hay mordedura, porque cambia el tratamiento que te ponen.</p>
+</section>
+
+</div>
+</body>
+</html>

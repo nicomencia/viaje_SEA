@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Un año por Asia — la propuesta</title>
+<style>
+  :root{
+    --ink:#0C1B2A;
+    --ink2:#122435;
+    --ink3:#182E42;
+    --bone:#ECE4D2;
+    --dim:#93A6B6;
+    --buoy:#E4573D;
+    --sea:#6FC0B4;
+    --rule:rgba(236,228,210,.14);
+    --display:'Palatino Linotype','Book Antiqua',Palatino,'Iowan Old Style',Georgia,serif;
+    --body:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',sans-serif;
+    --mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    background:var(--ink);
+    color:var(--bone);
+    font-family:var(--body);
+    font-size:16px;
+    line-height:1.62;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:680px;margin:0 auto;padding:0 20px 80px}
+
+  /* ---------- hero ---------- */
+  header{padding:64px 0 40px;border-bottom:1px solid var(--rule)}
+  .eyebrow{
+    font-family:var(--mono);font-size:11px;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--sea);margin:0 0 18px;
+  }
+  h1{
+    font-family:var(--display);font-weight:400;
+    font-size:clamp(34px,9vw,52px);line-height:1.06;
+    margin:0 0 20px;letter-spacing:-.01em;
+  }
+  h1 em{font-style:italic;color:var(--buoy)}
+  .dates{
+    font-family:var(--mono);font-size:13px;color:var(--dim);
+    letter-spacing:.04em;margin:0 0 26px;
+  }
+  .lede{font-size:17px;color:var(--bone);margin:0 0 14px}
+  .lede.b{color:var(--dim)}
+
+  /* ---------- stages ---------- */
+  .stage{padding:44px 0;border-bottom:1px solid var(--rule)}
+  .stage-head{display:flex;gap:16px;align-items:baseline;margin-bottom:6px}
+  .num{
+    font-family:var(--mono);font-size:12px;color:var(--buoy);
+    letter-spacing:.1em;padding-top:6px;flex:none;
+  }
+  h2{
+    font-family:var(--display);font-weight:400;
+    font-size:clamp(26px,6.5vw,34px);line-height:1.12;margin:0;
+  }
+  .when{
+    font-family:var(--mono);font-size:12px;color:var(--dim);
+    letter-spacing:.05em;margin:0 0 22px 44px;
+  }
+  .stage p{margin:0 0 14px}
+  .stage > p, .stage > .why, .stage > .flag, .stage > .weeks, .stage > figure{margin-left:44px}
+  @media(max-width:520px){
+    .when,.stage > p,.stage > .why,.stage > .flag,.stage > .weeks,.stage > figure{margin-left:0}
+    .stage-head{gap:12px}
+  }
+
+  h3{
+    font-family:var(--mono);font-size:11px;font-weight:600;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--sea);
+    margin:26px 0 10px;
+  }
+
+  /* ---------- week blocks ---------- */
+  .weeks{margin-top:6px}
+  .wk{padding:16px 0;border-top:1px solid var(--rule)}
+  .wk:first-child{border-top:none}
+  .wk-label{
+    font-family:var(--mono);font-size:11px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--buoy);margin:0 0 6px;
+  }
+  .wk-title{font-family:var(--display);font-size:20px;margin:0 0 8px}
+  .wk p{margin:0 0 10px}
+  .split{
+    border-left:2px solid var(--sea);padding-left:14px;margin:12px 0;
+  }
+  .split.you{border-left-color:var(--buoy)}
+  .split strong{font-family:var(--mono);font-size:11px;letter-spacing:.14em;
+    text-transform:uppercase;display:block;margin-bottom:4px;color:var(--sea)}
+  .split.you strong{color:var(--buoy)}
+
+  /* ---------- why panel ---------- */
+  .why{
+    background:var(--ink2);border-radius:2px;
+    padding:20px 22px;margin-top:22px;
+  }
+  .why h3{margin-top:0}
+  .why p:last-child{margin-bottom:0}
+
+  .flag{
+    font-size:15px;color:var(--dim);border-left:2px solid var(--rule);
+    padding-left:14px;margin-top:18px;
+  }
+  .flag b{color:var(--bone);font-weight:600}
+
+  /* ---------- map ---------- */
+  figure{margin:26px 0 0}
+  .mapbox{background:var(--ink2);border-radius:2px;padding:14px 10px 8px}
+  svg{width:100%;height:auto;display:block}
+  figcaption{
+    font-family:var(--mono);font-size:10.5px;color:var(--dim);
+    letter-spacing:.06em;text-align:center;padding:8px 6px 4px;
+  }
+  .legend{
+    display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;
+    padding:14px 8px 6px;border-top:1px solid var(--rule);margin-top:6px;
+  }
+  @media(max-width:440px){.legend{grid-template-columns:1fr}}
+  .legend div{font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:.03em}
+  .legend b{color:var(--bone);font-weight:600}
+  .legend .k{color:var(--buoy)}
+
+  /* ---------- closing ---------- */
+  .close{padding:48px 0 0}
+  ol.reasons{margin:0;padding-left:22px}
+  ol.reasons li{margin-bottom:14px}
+  ol.reasons b{color:var(--bone)}
+  ul.open{list-style:none;margin:0;padding:0}
+  ul.open li{
+    padding:12px 0;border-top:1px solid var(--rule);
+    font-size:15px;color:var(--dim);
+  }
+  ul.open b{color:var(--bone);font-weight:600}
+
+  /* ---------- licence table ---------- */
+  .lic{width:100%;border-collapse:collapse;margin:6px 0 8px;font-size:15px}
+  .lic td{padding:14px 0;border-top:1px solid var(--rule);vertical-align:top}
+  .lic tr:first-child td{border-top:none}
+  .lic .c{width:96px;padding-right:14px}
+  .lic .country{font-family:var(--display);font-size:18px;display:block;margin-bottom:2px}
+  .tag{
+    font-family:var(--mono);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;display:inline-block;padding:3px 7px;border-radius:2px;
+  }
+  .t-alta{background:var(--buoy);color:#0C1B2A;font-weight:700}
+  .t-media{background:rgba(228,87,61,.25);color:var(--buoy)}
+  .t-baja{background:rgba(111,192,180,.18);color:var(--sea)}
+  .t-nula{background:rgba(236,228,210,.1);color:var(--dim)}
+  @media(max-width:520px){
+    .lic td{display:block;border-top:none;padding:4px 0}
+    .lic tr{display:block;border-top:1px solid var(--rule);padding:14px 0}
+    .lic tr:first-child{border-top:none}
+    .lic .c{width:auto;padding-right:0}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="eyebrow">Plan de respaldo · sin working holiday</p>
+  <h1>Un año<br>por <em>Asia</em></h1>
+  <p class="dates">21 ENERO → 20 DE DICIEMBRE · 8 PAÍSES · ~11 MESES</p>
+  <p class="lede b"><b>Esta es la guía de respaldo.</b> El plan principal es el de viaje-asia-wh.html, con Japón en primavera gracias a la working holiday. Esta vale si no nos dan el visado; hasta el 9 de marzo los dos son idénticos.</p>
+  <p class="lede">La idea de fondo: viaje lento. Nada de saltar de país cada diez días. Bases de un mes, alquileres negociados sobre el terreno, y moto como forma de moverse siempre que tenga sentido — no como obligación.</p>
+  <p class="lede b">El orden no es aleatorio: está dictado por los climas. Cada país entra en su mejor ventana del año, y solo hay una forma de encajar los ocho sin comernos un monzón o un invierno mongol. Si movemos uno, se descolocan los demás.</p>
+  <p class="lede b">Y dos reglas que valen para todo el viaje. La primera: <b>cuando a uno le apetece algo que al otro no, cada uno hace lo suyo unos días y luego nos juntamos.</b> No es un apaño, es cómo está diseñado. La segunda: <b>nada de cautividad ni de alimentar animales para atraerlos.</b> Ni buceo con cebo, ni tocar fauna, ni espectáculos. Si un sitio solo funciona así, no vamos.</p>
+</header>
+
+<!-- ============ 1 FILIPINAS ============ -->
+<section class="stage">
+  <div class="stage-head">
+    <div class="num">01</div>
+    <h2>Filipinas</h2>
+  </div>
+  <p class="when">23 DE ENERO → 9 DE MARZO · ~6,5 SEMANAS · SCOOTER Y VUELOS INTERNOS</p>
+
+  <p><b>El aterrizaje.</b> Buceo primero, doce días cada uno por su lado, Ilocos juntos y Bicol al final, cuando está más seco. Nada de kilómetros: scooter suelto donde hace falta y vuelos internos entre archipiélagos. Las fechas de dentro son orientativas; la de salida, no, porque hay que comprar el vuelo para el visado.</p>
+
+  <p class="flag"><b>Vuelo comprado.</b> MU710 Madrid–Shanghái el 21 de enero a las 10:30, y MU211 Shanghái–Manila el 22 a las 21:10, aterrizando en Manila a la 01:00 del 23. Son 770 € los dos. La escala en Pudong son 14h50 de día, cubiertas por el tránsito sin visado de 240 horas: un día entero en Shanghái de regalo antes de empezar.</p>
+
+  <figure>
+    <div class="mapbox">
+      <svg viewBox="0 0 420 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mapa esquemático de Filipinas con las paradas de la ruta numeradas">
+        <!-- graticule -->
+        <g stroke="#ECE4D2" stroke-opacity=".07" stroke-width="1">
+          <line x1="57" y1="30" x2="57" y2="580"/>
+          <line x1="133" y1="30" x2="133" y2="580"/>
+          <line x1="209" y1="30" x2="209" y2="580"/>
+          <line x1="285" y1="30" x2="285" y2="580"/>
+          <line x1="361" y1="30" x2="361" y2="580"/>
+          <line x1="10" y1="76" x2="410" y2="76"/>
+          <line x1="10" y1="152" x2="410" y2="152"/>
+          <line x1="10" y1="228" x2="410" y2="228"/>
+          <line x1="10" y1="304" x2="410" y2="304"/>
+          <line x1="10" y1="380" x2="410" y2="380"/>
+          <line x1="10" y1="456" x2="410" y2="456"/>
+          <line x1="10" y1="532" x2="410" y2="532"/>
+        </g>
+
+        <!-- islands -->
+        <g fill="#1C3348" stroke="#6FC0B4" stroke-opacity=".45" stroke-width="1.1" stroke-linejoin="round">
+          <polygon points="148,57 190,53 217,65 213,106 232,137 220,167 198,190 194,213 220,220 243,217 255,236 281,243 293,266 274,281 258,262 232,232 190,232 156,236 156,209 129,190 125,152 144,129 144,91"/>
+          <polygon points="148,247 190,247 186,270 167,296 152,281"/>
+          <polygon points="114,327 125,334 95,380 72,410 27,441 23,429 65,395 87,365 103,323"/>
+          <polygon points="129,293 152,291 148,306 129,306"/>
+          <polygon points="205,312 251,319 255,346 228,365 205,342"/>
+          <polygon points="239,350 258,346 262,380 251,414 232,403 224,372"/>
+          <polygon points="281,331 289,334 285,372 262,399 258,388 274,361"/>
+          <polygon points="277,380 308,376 308,395 281,399"/>
+          <polygon points="296,323 323,331 331,361 312,380 304,350"/>
+          <polygon points="296,285 342,285 346,319 323,334 304,312"/>
+          <polygon points="205,448 243,448 266,464 293,445 323,418 346,388 372,407 384,437 369,483 350,521 338,547 323,532 296,524 274,483 247,479 209,494 205,471"/>
+        </g>
+
+        <!-- route: Cebu to Coron -->
+        <g fill="none" stroke="#ECE4D2" stroke-opacity=".5" stroke-width="1.4" stroke-dasharray="3 5" stroke-linecap="round">
+          <path d="M289,331 L262,384 L141,304"/>
+          <!-- Ilocos to Bicol, by air via Manila -->
+          <path d="M148,91 Q250,150 274,262 L266,278"/>
+        </g>
+        <!-- branch: her -->
+        <path d="M141,304 L110,334 L148,91" fill="none" stroke="#6FC0B4" stroke-width="1.4" stroke-dasharray="2 6" stroke-opacity=".85" stroke-linecap="round"/>
+        <!-- branch: him -->
+        <path d="M141,304 L171,122 L148,91" fill="none" stroke="#E4573D" stroke-width="1.4" stroke-dasharray="2 6" stroke-opacity=".85" stroke-linecap="round"/>
+
+        <!-- pins -->
+        <g font-family="ui-monospace,Menlo,monospace" font-size="10.5" font-weight="700" text-anchor="middle">
+          <g>
+            <circle cx="289" cy="331" r="9.5" fill="#E4573D"/><text x="289" y="335" fill="#0C1B2A">1</text>
+            <circle cx="262" cy="384" r="9.5" fill="#E4573D"/><text x="262" y="388" fill="#0C1B2A">2</text>
+            <circle cx="141" cy="304" r="9.5" fill="#E4573D"/><text x="141" y="308" fill="#0C1B2A">3</text>
+            <circle cx="110" cy="334" r="9.5" fill="#6FC0B4"/><text x="110" y="338" fill="#0C1B2A">4</text>
+            <circle cx="171" cy="122" r="9.5" fill="#E4573D"/><text x="171" y="126" fill="#0C1B2A">5</text>
+            <circle cx="148" cy="91" r="9.5" fill="#ECE4D2"/><text x="148" y="95" fill="#0C1B2A">6</text>
+            <circle cx="274" cy="262" r="9.5" fill="#E4573D"/><text x="274" y="266" fill="#0C1B2A">7</text>
+            <circle cx="266" cy="278" r="9.5" fill="#E4573D"/><text x="266" y="282" fill="#0C1B2A">8</text>
+          </g>
+        </g>
+      </svg>
+      <div class="legend">
+        <div><span class="k">1</span> <b>Malapascua</b> · zorros y cursos</div>
+        <div><span class="k">2</span> <b>Moalboal</b> · Visayas</div>
+        <div><span class="k">3</span> <b>Coron</b> · pecios y dugongos</div>
+        <div><span class="k">4</span> <b>El Nido</b> · travesía en barco</div>
+        <div><span class="k">5</span> <b>Cordillera</b> · ruta en moto</div>
+        <div><span class="k">6</span> <b>Vigan</b> · reencuentro e Ilocos</div>
+        <div><span class="k">7</span> <b>Legazpi</b> · volcán Mayón</div>
+        <div><span class="k">8</span> <b>Donsol</b> · tiburón ballena</div>
+      </div>
+    </div>
+    <figcaption>MAPA ESQUEMÁTICO · DE CEBÚ A ILOCOS, Y BICOL AL FINAL</figcaption>
+  </figure>
+
+  <div class="weeks">
+    <div class="wk">
+      <p class="wk-label">~23 ene – 3 feb · diez días</p>
+      <p class="wk-title">Malapascua: los cursos y los zorros</p>
+      <p>Aterrizamos a la una de la madrugada: primera noche junto al aeropuerto y vuelo a Cebú. De ahí, van hasta Maya y banca a la isla. <b>El tiburón zorro es el motivo:</b> inmersiones al amanecer en Kimud Shoal, visible todo el año, y uno de los poquísimos sitios del planeta donde es fiable.</p>
+      <p><b>Él saca el Open Water y, seguido, el Advanced,</b> unos cinco o seis días entre los dos cursos. Los zorros de Kimud están a 14–20 m y se ven ya con el Open Water. Con el Advanced entra también lo que pasa de 18 m: el pecio del Dona Marilyn y las paredes de Gato. Desde aquí buceamos juntos el resto del viaje, en Coron, Komodo y Borneo. Ella, mientras dura el curso, bucea en grupo con divemaster.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">~3–7 feb · tres o cuatro días</p>
+      <p class="wk-title">Visayas, a ritmo bajo</p>
+      <p>Moalboal con sus sardinas y tortugas, Kawasan, y salto a Bohol o Siquijor si apetece. Sin plan fuerte, scooter de alquiler por días para movernos. Es la parte que absorbe los retrasos.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">~7–13 feb · una semana</p>
+      <p class="wk-title">Coron y Busuanga</p>
+      <p>Pecios japoneses de la Segunda Guerra Mundial — buceo de nivel mundial, y varios de los mejores pasan de 18 m, así que entramos los dos —, el lago Kayangan, aguas termales. Y el norte de Busuanga, que es <b>zona de dugongos</b>: hay operadores que salen a buscarlos, con avistamientos reales pero no garantizados.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">~13–25 feb · doce días</p>
+      <p class="wk-title">Aquí cada uno lo suyo</p>
+      <div class="split">
+        <strong>Ella</strong>
+        <p>Travesía en barco de Coron a El Nido, cuatro o cinco días durmiendo en islas y playas sin nadie. Después, días sueltos en El Nido o Port Barton a su aire, y vuelo a Manila para subir a Vigan.</p>
+      </div>
+      <div class="split you">
+        <strong>Él</strong>
+        <p>Vuelo a Manila, bus a Baguio y moto de alquiler — una XR150 o similar, en torno a 20 €/día con descuento por semana. Halsema Highway hasta Sagada, las terrazas de Banaue, Kalinga y bajada a la costa por Vigan. Es <i>la</i> ruta motera del país y en febrero está seca.</p>
+      </div>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">~25 feb – 1 mar · cuatro o cinco días</p>
+      <p class="wk-title">Ilocos, juntos</p>
+      <p>Reencuentro en Vigan. El norte es la parte amable: pueblo colonial, dunas de Paoay, playas de Pagudpud. Se puede hacer en moto sin que sea una paliza, o en coche si preferimos. Vuelo de Laoag a Manila y enlace a Legazpi.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">~1–8 mar · una semana</p>
+      <p class="wk-title">Bicol: el Mayón y Donsol</p>
+      <p><b>Va al final por el clima.</b> Legazpi está en la costa del Pacífico, la única parte del país donde llueve en invierno: en enero llueve unos 20 días al mes, en marzo unos 15 y con dos horas más de sol. Y los tiburones ballena de Donsol tienen su temporada alta de marzo a mayo.</p>
+      <p>Las ruinas de Cagsawa con el volcán detrás, Lignon Hill al amanecer, campo de lava. El Mayón es tímido y se tapa de nubes: conviene tener varios días, no una tarde. Hay zona de exclusión permanente, así que es volcán de rodear, no de subir.</p>
+      <p>Después, Donsol, a un par de horas: <b>tiburón ballena a esnórquel, sin cebo y regulado</b>, nada que ver con Oslob. Se sale al amanecer y algunos días no aparecen: hay que contar con tres o cuatro salidas, no una.</p>
+      <p><b>Ojo con el Mayón:</b> en 2026 ha pasado siete meses en nivel de alerta 3 —de enero a agosto— y volvió a él el 30 de octubre. Con nivel 3 se ve desde fuera, y si hay lava, de noche se ve el resplandor; pero se cancelan vuelos a Legazpi por la ceniza. Se decide a finales de febrero con el boletín delante: si sube a 4, esos días se quedan en Ilocos o en Palawan.</p>
+      <p><b>Y la temporada de 2026 fue mala en Donsol</b>, con días seguidos sin avistamientos en pleno febrero. Si a primeros de febrero los partes siguen igual, la alternativa es Pintuyan, en Leyte del Sur, sin cebo ni contacto y con mucha menos gente, que se mete en los días de Visayas.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">8–9 mar</p>
+      <p class="wk-title">Manila y salida</p>
+      <p>Vuelo de Legazpi a Manila el 8 y noche allí, sin enlazar el mismo día: si un vuelo de Bicol se cancela por la ceniza, no perdemos el de Taipéi. Vuelo a Taipéi el martes 9 de marzo.</p>
+    </div>
+  </div>
+
+  <div class="why">
+    <h3>Por qué aquí y por qué ahora</h3>
+    <p>Enero–marzo es plena estación seca en casi todo el país. La excepción es la costa del Pacífico, que es donde está Bicol, y por eso va al final. Así el tiburón ballena de Donsol cae en su temporada alta, la Cordillera en febrero, seca, y el buceo de Cebú y Palawan al principio.</p>
+    <p>Es además el aterrizaje más suave posible para empezar un año fuera: inglés en todas partes, precios bajos, cero exigencia logística, y un visado de 59 días que se saca antes de salir, sin trámites allí. Empezamos el viaje descansando, no sufriendo.</p>
+  </div>
+
+  <p class="flag"><b>La fecha de salida:</b> el 9 de marzo. El visado de 59 días daría hasta el 22, pero cada día de más aquí es uno menos en Taiwán, porque Japón sigue siendo el 27. El billete Manila → Taipéi se compra en diciembre, antes de pedir el visado, que lo exige.</p>
+
+  <p class="flag"><b>Sobre la moto:</b> en islas pequeñas no tiene sentido y no la metemos — scooter suelto por días y ya. La moto de verdad es un tramo de una semana larga, en solitario, mientras la otra está en el barco. Nadie arrastra a nadie.</p>
+
+</section>
+
+<!-- ============ 2 TAIWÁN ============ -->
+<section class="stage">
+  <div class="stage-head">
+    <div class="num">02</div>
+    <h2>Taiwán</h2>
+  </div>
+  <p class="when">9 DE MARZO → 5 DE ABRIL · ~4 SEMANAS · SCOOTER Y TREN</p>
+
+  <p><b>Vuelta a la isla, con los amigos de ella por medio.</b> Taiwán es fácil de viajar —transporte impecable, todo señalizado, seguro a cualquier hora—, así que sigue funcionando como aterrizaje suave aunque ya no sea el primer país.</p>
+
+  <figure>
+    <div class="mapbox">
+      <svg viewBox="0 0 400 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mapa esquemático de Taiwán con la vuelta a la isla">
+        <g stroke="#ECE4D2" stroke-opacity=".07" stroke-width="1">
+          <line x1="70" y1="15" x2="70" y2="545"/>
+          <line x1="168" y1="15" x2="168" y2="545"/>
+          <line x1="266" y1="15" x2="266" y2="545"/>
+          <line x1="20" y1="98" x2="330" y2="98"/>
+          <line x1="20" y1="238" x2="330" y2="238"/>
+          <line x1="20" y1="378" x2="330" y2="378"/>
+          <line x1="20" y1="518" x2="330" y2="518"/>
+        </g>
+
+        <polygon fill="#1C3348" stroke="#6FC0B4" stroke-opacity=".45" stroke-width="1.1" stroke-linejoin="round"
+          points="242,28 290,51 298,77 287,126 273,182 255,238 238,322 217,378 175,434 154,490 133,504 119,469 87,413 63,336 42,266 42,182 105,126 154,84 196,49"/>
+
+        <path d="M246,66 L252,211 L199,333 L189,384 L140,497 L56,351 L140,279 L157,230 L246,66" fill="none" stroke="#E4573D" stroke-width="1.6" stroke-dasharray="3 5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".85"/>
+
+        <g font-family="ui-monospace,Menlo,monospace" font-size="10.5" font-weight="700" text-anchor="middle">
+          <circle cx="246" cy="66" r="9.5" fill="#ECE4D2"/><text x="246" y="70" fill="#0C1B2A">1</text>
+          <circle cx="252" cy="211" r="9.5" fill="#E4573D"/><text x="252" y="215" fill="#0C1B2A">2</text>
+          <circle cx="199" cy="333" r="9.5" fill="#E4573D"/><text x="199" y="337" fill="#0C1B2A">3</text>
+          <circle cx="189" cy="384" r="9.5" fill="#E4573D"/><text x="189" y="388" fill="#0C1B2A">4</text>
+          <circle cx="140" cy="497" r="9.5" fill="#E4573D"/><text x="140" y="501" fill="#0C1B2A">5</text>
+          <circle cx="56" cy="351" r="9.5" fill="#E4573D"/><text x="56" y="355" fill="#0C1B2A">6</text>
+          <circle cx="140" cy="279" r="9.5" fill="#E4573D"/><text x="140" y="283" fill="#0C1B2A">7</text>
+          <circle cx="157" cy="230" r="9.5" fill="#E4573D"/><text x="157" y="234" fill="#0C1B2A">8</text>
+        </g>
+      </svg>
+      <div class="legend">
+        <div><span class="k">1</span> <b>Taipéi</b> · llegada y termas</div>
+        <div><span class="k">2</span> <b>Hualien</b> · costa este</div>
+        <div><span class="k">3</span> <b>Valle del Rift</b> · arrozales</div>
+        <div><span class="k">4</span> <b>Taitung</b> · Isla Verde</div>
+        <div><span class="k">5</span> <b>Kenting</b> · sur y playa</div>
+        <div><span class="k">6</span> <b>Tainan</b> · comida y templos</div>
+        <div><span class="k">7</span> <b>Alishan</b> · bosque y té</div>
+        <div><span class="k">8</span> <b>Sun Moon Lake</b> · y Hehuanshan</div>
+      </div>
+    </div>
+    <figcaption>MAPA ESQUEMÁTICO · VUELTA A LA ISLA</figcaption>
+  </figure>
+
+  <div class="weeks">
+    <div class="wk">
+      <p class="wk-label">Semana 1</p>
+      <p class="wk-title">Taipéi y el norte</p>
+      <p>Mercados nocturnos, termas de Beitou, los pueblos de montaña de Jiufen y Pingxi, y el museo del Palacio Nacional, que tiene la mejor colección de arte chino del mundo. <b>Jiufen está en Ruifang, que es justo donde trabaja él en marzo</b>, así que el reencuentro cae solo.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">Semanas 2–3</p>
+      <p class="wk-title">Costa este y sur</p>
+      <p>La bajada por el este es lo mejor de la isla: la carretera 11 pegada al Pacífico, y la 9 por el Valle del Rift entre arrozales y montaña. Isla Verde a un salto en ferry desde Taitung, con sus termas de agua salada. Y abajo Kenting, que es playa y clima tropical.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">Semana 4</p>
+      <p class="wk-title">Subida por el oeste</p>
+      <p>Tainan, la ciudad antigua y la capital gastronómica del país. Alishan y sus bosques de niebla. Sun Moon Lake. Y si apetece altura, Hehuanshan por la vertiente oeste, que pasa de los 3.200 m y es de las carreteras más altas de Asia oriental.</p>
+      <p><b>Plan con los amigos:</b> él es chef, así que Tainan es la excusa perfecta — el circuito de puestos de la ciudad, mercados y algún día de cocinar juntos.</p>
+    </div>
+  </div>
+
+  <div class="why">
+    <h3>Por qué aquí y por qué ahora</h3>
+    <p>Marzo es la segunda mejor época del año en Taiwán, solo por detrás de octubre y noviembre. Se acabó el invierno gris del norte, la temporada de lluvias no empieza hasta mayo, los tifones quedan lejísimos y están los cerezos. Temperatura ideal para moverse.</p>
+    <p>Y va aquí porque sus amigos están en Taiwán de marzo a mayo: <b>él trabaja en Ruifang durante marzo</b>, que es el distrito de Jiufen, y luego pasan abril y mayo en Taipéi. Llegamos el 9 de marzo, con tres semanas por delante de su mes en Ruifang. Si queremos alargar, siguen ahí hasta mayo y Vietnam aguanta empezar dos semanas más tarde.</p>
+  </div>
+
+  <p class="flag"><b>Taroko, el aviso importante:</b> el desfiladero sigue parcialmente cerrado desde el terremoto de Hualien de 2024, agravado por los tifones posteriores. Los senderos clásicos —Shakadang, Gruta de las Golondrinas, Túnel de los Nueve Giros, Zhuilu— siguen sin abrir, y la carretera principal funciona con accesos controlados a horas fijas. Se puede ver una parte, pero no es la excursión que sale en las guías antiguas. Shakadang y la Gruta de las Golondrinas tienen las obras previstas para 2031, así que en 2027 seguirán cerrados. Hay que consultar el estado el mismo día y no montar el viaje alrededor de ella.</p>
+
+  
+  
+  
+  
+
+  <p class="flag"><b>La moto en Taiwán no es necesaria:</b> el transporte público cubre la isla entera. Aporta en Isla Verde, la costa este, Kenting y la zona de Sun Moon Lake — se alquila suelta por días donde toca y el resto en tren. Precios y papeleo, en el documento de la moto.</p>
+</section>
+
+<!-- ============ 3 VIETNAM ============ -->
+<section class="stage">
+  <div class="stage-head">
+    <div class="num">03</div>
+    <h2>Vietnam</h2>
+  </div>
+  <p class="when">6 DE ABRIL → 17 DE MAYO · ~6 SEMANAS · NORTE A SUR</p>
+
+  <p><b>El país entero de arriba abajo, en dos 50 cc.</b> Son las únicas motos que podemos conducir legalmente aquí, porque no piden carné. Quince o dieciséis jornadas cortas, de 70 a 100 km. Los tramos bonitos se conducen; los largos y feos van con las motos metidas en el autobús nocturno o en el tren. El resto del tiempo no tiene nada que ver con la moto.</p>
+
+  <figure>
+    <div class="mapbox">
+      <svg viewBox="0 0 400 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mapa esquemático de Vietnam con la ruta de norte a sur">
+        <g stroke="#ECE4D2" stroke-opacity=".07" stroke-width="1">
+          <line x1="14" y1="10" x2="14" y2="545"/>
+          <line x1="82" y1="10" x2="82" y2="545"/>
+          <line x1="150" y1="10" x2="150" y2="545"/>
+          <line x1="218" y1="10" x2="218" y2="545"/>
+          <line x1="286" y1="10" x2="286" y2="545"/>
+          <line x1="8" y1="61" x2="292" y2="61"/>
+          <line x1="8" y1="129" x2="292" y2="129"/>
+          <line x1="8" y1="197" x2="292" y2="197"/>
+          <line x1="8" y1="265" x2="292" y2="265"/>
+          <line x1="8" y1="333" x2="292" y2="333"/>
+          <line x1="8" y1="401" x2="292" y2="401"/>
+          <line x1="8" y1="469" x2="292" y2="469"/>
+        </g>
+
+        <polygon fill="#1C3348" stroke="#6FC0B4" stroke-opacity=".45" stroke-width="1.1" stroke-linejoin="round"
+          points="14,44 48,34 92,34 119,15 160,31 190,75 213,77 167,105 160,122 139,136 136,163 160,201 180,231 218,262 252,299 255,340 258,377 252,411 221,435 177,456 163,469 126,483 105,500 99,517 116,517 119,452 143,411 194,391 197,333 187,299 160,248 129,204 95,170 75,139 71,105 37,85"/>
+
+        <!-- tramos en tren -->
+        <path d="M138,94 L152,211" fill="none" stroke="#ECE4D2" stroke-opacity=".55" stroke-width="1.6" stroke-dasharray="2 6" stroke-linecap="round"/>
+        <!-- tramos rodados -->
+        <path d="M112,24 L138,94" fill="none" stroke="#E4573D" stroke-width="2" stroke-linecap="round" stroke-opacity=".9"/>
+        <path d="M152,211 L196,250 L218,264 L211,321 L226,403 L167,443" fill="none" stroke="#E4573D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".9"/>
+
+        <g font-family="ui-monospace,Menlo,monospace" font-size="10.5" font-weight="700" text-anchor="middle">
+          <circle cx="112" cy="24" r="9.5" fill="#E4573D"/><text x="112" y="28" fill="#0C1B2A">1</text>
+          <circle cx="138" cy="94" r="9.5" fill="#ECE4D2"/><text x="138" y="98" fill="#0C1B2A">2</text>
+          <circle cx="152" cy="211" r="9.5" fill="#E4573D"/><text x="152" y="215" fill="#0C1B2A">3</text>
+          <circle cx="196" cy="250" r="9.5" fill="#E4573D"/><text x="196" y="254" fill="#0C1B2A">4</text>
+          <circle cx="218" cy="264" r="9.5" fill="#E4573D"/><text x="218" y="268" fill="#0C1B2A">5</text>
+          <circle cx="211" cy="321" r="9.5" fill="#E4573D"/><text x="211" y="325" fill="#0C1B2A">6</text>
+          <circle cx="226" cy="403" r="9.5" fill="#E4573D"/><text x="226" y="407" fill="#0C1B2A">7</text>
+          <circle cx="167" cy="443" r="9.5" fill="#ECE4D2"/><text x="167" y="447" fill="#0C1B2A">8</text>
+        </g>
+
+        <!-- clave -->
+        <g font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#93A6B6">
+          <line x1="300" y1="30" x2="326" y2="30" stroke="#E4573D" stroke-width="2"/>
+          <text x="332" y="34">en moto</text>
+          <line x1="300" y1="50" x2="326" y2="50" stroke="#ECE4D2" stroke-opacity=".55" stroke-width="1.6" stroke-dasharray="2 6"/>
+          <text x="332" y="54">en tren</text>
+        </g>
+      </svg>
+      <div class="legend">
+        <div><span class="k">1</span> <b>Ha Giang</b> · el bucle</div>
+        <div><span class="k">2</span> <b>Hanoi</b> · compra de motos</div>
+        <div><span class="k">3</span> <b>Phong Nha</b> · cuevas</div>
+        <div><span class="k">4</span> <b>Hue</b> · tumbas imperiales</div>
+        <div><span class="k">5</span> <b>Hoi An</b> · y paso de Hai Van</div>
+        <div><span class="k">6</span> <b>Kon Tum</b> · carretera Ho Chi Minh</div>
+        <div><span class="k">7</span> <b>Dalat</b> · altiplanos, 1.500 m</div>
+        <div><span class="k">8</span> <b>Saigón</b> · venta y salida</div>
+      </div>
+    </div>
+    <figcaption>MAPA ESQUEMÁTICO · ~1.100 KM RODADOS</figcaption>
+  </figure>
+
+  <div class="weeks">
+    <div class="wk">
+      <p class="wk-label">Semana 1 · 6–12 abr</p>
+      <p class="wk-title">Hanoi y las motos</p>
+      <p>Unos días de ciudad para comprar las dos 50 cc, revisar papeles, comprar casco, guantes y chaqueta, y dar las primeras vueltas. Al final de la semana, autobús nocturno a Ha Giang con las motos en la bodega, reservándoles sitio antes.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">Semana 2 · 12–18 abr</p>
+      <p class="wk-title">El bucle de Ha Giang</p>
+      <p>Arriba del todo, pegado a la frontera china: <b>Ha Giang es la mejor carretera del país sin discusión</b> — karst vertical, el paso de Ma Pi Leng, pueblos hmong. Son unos 350 km en cinco etapas, durmiendo en casas de familias y con las mochilas grandes guardadas en un hostal de la ciudad. El alojamiento tramita el permiso de zona fronteriza. Si ella prefiere no conducir aquí, va con <i>easy rider</i> de una agencia con licencia, unos 200 €, y él al lado con su 50 cc. Vuelta a Hanoi en autobús nocturno.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">Semana 3 · 19–25 abr</p>
+      <p class="wk-title">Ninh Binh y salto a Phong Nha</p>
+      <p>De Hanoi a Ninh Binh en moto, 95 km por llano: la primera etapa de verdad. Barca entre karst y un par de días por los alrededores. Después, tren a Dong Hoi con las motos como carga, y 45 km hasta Phong Nha.</p>
+      <p>Si apetece la bahía de Lan Ha, se hace antes desde Hanoi en una escapada de dos días en autobús, dejando las motos en el hostal.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">Semana 4 · 26 abr–2 may</p>
+      <p class="wk-title">Phong Nha, Hue y Hai Van</p>
+      <p>El mejor parque de cuevas del sudeste asiático: Paradise Cave, Dark Cave, y el trekking de Tu Lan si nos animamos. Tren a Hue. De Hue a Lang Co, 65 km hasta la playa, y al día siguiente el paso de Hai Van hasta Hoi An, otros 65.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">Semana 5 · 3–9 may</p>
+      <p class="wk-title">Hoi An y la carretera Ho Chi Minh</p>
+      <p>Unos días de base en Hoi An: sastrería, clases de cocina y playa. Después, <b>el tramo de la carretera Ho Chi Minh que se considera el más bonito del país</b>: selva, montaña y carretera casi vacía, de Hoi An a Kon Tum por Kham Duc y Dak Glei en tres o cuatro etapas, unos 300 km.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">Semana 6 · 10–17 may</p>
+      <p class="wk-title">Dalat, Saigón y venta</p>
+      <p>Autobús nocturno de Kon Tum a Dalat con las motos: son 400 km de llano con camiones que no merecen la pena. Dalat a 1.500 m, fresco, cascadas y café, con salidas cortas por los alrededores. Autobús a Saigón y venta de las motos, que en 50 cc es fácil porque son las de los estudiantes. Si sobran días, el delta del Mekong es llano y de distancias cortas, perfecto para una 50 cc. Vuelo a Borneo con escala, normalmente en Kuala Lumpur.</p>
+    </div>
+  </div>
+
+  <div class="why">
+    <h3>Por qué aquí y por qué ahora</h3>
+    <p>El norte solo es bueno de marzo a mayo, y abril es su mejor momento: la llovizna gris del invierno ya ha levantado y todavía no ha llegado el calor húmedo. Es también la primera conducción de verdad, con un mecánico cada cinco kilómetros. Como rodaje para Mongolia se queda corto, porque una 50 cc no se parece a la Shineray de allí, pero sí acostumbra a las carreteras asiáticas.</p>
+    <p>Y es el país que salva el presupuesto: barato de dormir, de comer y de moverse, justo después de Filipinas y Taiwán.</p>
+  </div>
+
+  <p class="flag"><b>Por qué norte a sur y no al revés:</b> por el clima. El norte está en su mejor momento en abril y el calor húmedo llega antes allí que al sur. El vuelo a Kota Kinabalu ya no es argumento: el directo Saigón–Kota Kinabalu de AirAsia dejó de operar en junio de 2026, y hoy desde las dos ciudades se va con escala, normalmente en Kuala Lumpur.</p>
+
+  <p class="flag"><b>Las motos: dos 50 cc de marchas.</b> Compradas de segunda mano en Hanoi, en grupos de Facebook o en Chợ Tốt, y vendidas en Saigón. Mejor de marchas, tipo Cub, que scooter, porque en las subidas se mete primera. La que más merece la pena es la SYM Elegant 50; las Cub 50 de marcas locales son más comunes y se arreglan en cualquier sitio. Unos 350 € cada una, recuperando algo más de la mitad al venderlas. <b>Lo crítico al comprar:</b> que los papeles digan 50 cc y el motor sea el original. Si el anuncio dice "up máy" o "lên máy", le han cambiado el motor, y entonces volvemos a ir sin carné y sin seguro.</p>
+
+  <p class="flag"><b>Por qué 50 cc:</b> Vietnam solo reconoce el permiso internacional del Convenio de Viena de 1968, y España solo expide el de Ginebra de 1949. Con una moto de 110 o 150 iríamos legalmente sin carné, y el seguro no cubriría un accidente. Las de menos de 50 cc no necesitan carné en Vietnam, solo matrícula y casco, así que con ellas vamos legales y cubiertos. Hay que confirmarlo por escrito con la aseguradora al contratar. Velocidad máxima de 50 km/h, frenos de tambor: en las bajadas largas, marcha corta y freno motor.</p>
+
+  <p class="flag"><b>30 de abril y 1 de mayo:</b> son festivos nacionales y todo el país viaja. Nos pilla entre Phong Nha y Hue: reservar ese tren y el alojamiento con una o dos semanas de antelación.</p>
+
+  <p class="flag"><b>Un matiz sobre el tren:</b> la moto no viaja contigo, va como carga y suele llegar un día después. Se factura en la oficina de mercancías, no en la taquilla de billetes. Cuesta unos 20–30 € por moto, más el billete de pasajero de 25–45 € por persona. Barato, pero hay que contar el día de desfase. En los autobuses nocturnos la moto va en la bodega del mismo autobús.</p>
+</section>
+
+<!-- ============ 4 BORNEO ============ -->
+<section class="stage">
+  <div class="stage-head">
+    <div class="num">04</div>
+    <h2>Borneo · Sabah</h2>
+  </div>
+  <p class="when">18 DE MAYO → 15 DE JUNIO · ~4 SEMANAS · SIN MOTOS</p>
+
+  <p><b>El mes se organiza alrededor de una idea: hay tres niveles de encuentro con orangutanes, y los hacemos en orden.</b> Empiezas viéndolos a diez metros y acabas buscándolos a cincuenta de altura en selva primaria, sin saber si aparecerán. Lo demás es selva, río y playa.</p>
+
+  <figure>
+    <div class="mapbox">
+      <svg viewBox="0 0 400 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mapa esquemático de Sabah con las paradas de la ruta">
+        <g stroke="#ECE4D2" stroke-opacity=".07" stroke-width="1">
+          <line x1="60" y1="12" x2="60" y2="318"/>
+          <line x1="145" y1="12" x2="145" y2="318"/>
+          <line x1="230" y1="12" x2="230" y2="318"/>
+          <line x1="315" y1="12" x2="315" y2="318"/>
+          <line x1="20" y1="42" x2="380" y2="42"/>
+          <line x1="20" y1="127" x2="380" y2="127"/>
+          <line x1="20" y1="212" x2="380" y2="212"/>
+          <line x1="20" y1="297" x2="380" y2="297"/>
+        </g>
+
+        <polygon fill="#1C3348" stroke="#6FC0B4" stroke-opacity=".45" stroke-width="1.1" stroke-linejoin="round"
+          points="149,38 110,76 76,127 42,170 51,212 76,246 110,268 170,280 221,285 263,280 306,263 331,246 361,212 331,187 306,161 285,136 268,102 221,85 187,59 161,25"/>
+
+        <path d="M91,129 L136,125 L255,140 L280,170 L238,216 L307,257 L308,288" fill="none" stroke="#E4573D" stroke-width="1.6" stroke-dasharray="3 5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".85"/>
+
+        <g font-family="ui-monospace,Menlo,monospace" font-size="10.5" font-weight="700" text-anchor="middle">
+          <circle cx="91" cy="129" r="9.5" fill="#ECE4D2"/><text x="91" y="133" fill="#0C1B2A">1</text>
+          <circle cx="136" cy="125" r="9.5" fill="#E4573D"/><text x="136" y="129" fill="#0C1B2A">2</text>
+          <circle cx="255" cy="140" r="9.5" fill="#E4573D"/><text x="255" y="144" fill="#0C1B2A">3</text>
+          <circle cx="280" cy="170" r="9.5" fill="#E4573D"/><text x="280" y="174" fill="#0C1B2A">4</text>
+          <circle cx="238" cy="216" r="9.5" fill="#E4573D"/><text x="238" y="220" fill="#0C1B2A">5</text>
+          <circle cx="307" cy="257" r="9.5" fill="#6FC0B4"/><text x="307" y="261" fill="#0C1B2A">6</text>
+        </g>
+      </svg>
+      <div class="legend">
+        <div><span class="k">1</span> <b>Kota Kinabalu</b> · llegada</div>
+        <div><span class="k">2</span> <b>Kundasang</b> · Parque Kinabalu</div>
+        <div><span class="k">3</span> <b>Sepilok</b> · nivel 1</div>
+        <div><span class="k">4</span> <b>Kinabatangan</b> · nivel 2</div>
+        <div><span class="k">5</span> <b>Danum Valley</b> · nivel 3</div>
+        <div><span class="k">6</span> <b>Semporna</b> · Mabul y Kapalai</div>
+      </div>
+    </div>
+    <figcaption>MAPA ESQUEMÁTICO · LOS TRES NIVELES DE ORANGUTÁN</figcaption>
+  </figure>
+
+  <div class="weeks">
+    <div class="wk">
+      <p class="wk-label">Semana 1</p>
+      <p class="wk-title">Kota Kinabalu y las tierras altas</p>
+      <p>Aterrizaje suave y subida a Kundasang, a 1.500 m con el Kinabalu de frente: granjas lecheras, plantaciones de té, las termas y la pasarela de dosel de Poring, senderos suaves en la base del parque. Hace fresco y se duerme con manta, que después de cuatro meses de trópico sienta muy bien.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">Semana 2</p>
+      <p class="wk-title">Sepilok y el río Kinabatangan</p>
+      <p><b>Nivel 1:</b> Sepilok, centro de rehabilitación de orangutanes huérfanos que aprenden a volver al bosque. No es un zoo: los orangutanes viven sueltos en la reserva y van a las plataformas de comida mientras aprenden a buscarse la suya, y la comida estaría igual sin visitantes. Al lado, el Rainforest Discovery Centre, con pasarela de dosel y fauna libre. El centro de osos malayos es opcional: es un santuario, pero los osos viven en recintos porque la mayoría no puede volver al bosque.</p>
+      <p><b>Nivel 2:</b> el Kinabatangan, ya salvajes de verdad. Lodges a orilla de río y salidas en barca al amanecer y al atardecer. Es la mayor densidad de fauna de Sabah: además del orangután salen monos narigudos, elefantes pigmeos y cálaos. Tres noches. Por el camino, las cuevas de Gomantong.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">Semana 3</p>
+      <p class="wk-title">Danum Valley</p>
+      <p><b>Nivel 3:</b> selva primaria intacta, sin plataformas ni recintos. Es la experiencia buena y la que menos se parece a nada, pero hay que ir con la expectativa correcta: las probabilidades son moderadas precisamente porque el bosque es denso y los animales están donde quieren. Tres noches en el Danum Valley Field Centre, el centro de investigación, más una antes en Lahad Datu, porque el traslado sale de allí a las 8:30. <b>Reservando directamente con el centro, no con agencia:</b> por libre son unos 800 € los dos; con agencia, el triple. Con dos noches, unos 560 €, pero queda un solo día entero y una mañana de lluvia se lo come. Hay que escribirles en diciembre para confirmar el precio y reservar en febrero o marzo.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">Semana 4</p>
+      <p class="wk-title">Semporna, Mabul y playa</p>
+      <p>Bajada al sureste, durmiendo en Semporna y saliendo cada día a las islas: Exteriores no desaconseja la zona, pero pide evitar pernoctar en las islas de la costa este de Sabah y moverse con agencias locales. Arrecife, macro, tortugas y no hacer nada. Es el cierre del mes de descanso, justo antes de Mongolia.</p>
+    </div>
+  </div>
+
+  <div class="why">
+    <h3>Por qué aquí y por qué ahora</h3>
+    <p>Mayo cae entre monzones, que es la ventana buena. Y funciona como descanso deliberado después de seis semanas de carretera y antes del tramo más duro del viaje. Un mes de recuperación puesto a propósito, no un hueco desaprovechado.</p>
+    <p>Cero motos, cero logística, cero kilómetros. Mochila, barca y selva.</p>
+  </div>
+
+  <p class="flag"><b>El Kinabalu, descartado:</b> subirlo son dos días y unos 350 € por persona, sin garantía de cumbre si llueve. Se ve de frente desde Kundasang y se camina por su base, que es gratis.</p>
+
+  <p class="flag"><b>Opcional — bucear en Sipadan.</b> Encaja con nuestro criterio: no hay cebo ni contacto, retiraron todos los alojamientos de la isla en 2005 y el límite diario de visitantes <i>es</i> la medida de conservación. Pero hay que entrar por el sistema de permisos, con reserva de meses y mínimo tres noches, y exige Advanced Open Water, que él tendrá desde Filipinas. Si no queremos atarnos, Mabul y Kapalai en salidas de día desde Semporna siguen siendo excelentes.</p>
+
+  <p class="flag"><b>Cómo nos movemos:</b> todo por carretera, sin vuelos internos. Minibús de Kota Kinabalu a Kundasang (2 h); autobús de la línea a Sandakan hasta el cruce de Sepilok (5–6 h); el traslado del lodge al Kinabatangan; furgoneta a Lahad Datu; y autobús a Semporna (2,5 h), saliendo por la mañana porque es la conexión menos fiable. Unos 100 € los dos en total. En Kundasang, taxis negociados por días, o coche de alquiler desde Kota Kinabalu si queremos movernos mucho.</p>
+
+  <p class="flag"><b>La salida, por Seúl:</b> en junio no hay vuelos directos del sudeste asiático a Mongolia. Se vuela de Tawau a Kota Kinabalu y de ahí a Seúl, con directos, y de Seúl a Ulán Bator. Como Borneo acaba el 15 y Mongolia empieza el 20, nos quedamos <b>cuatro días en Seúl</b>, del 16 al 19 de junio. Es caro, unos 70 € al día los dos, pero es un cambio de aire total entre la selva y la estepa. Comprar los vuelos en marzo o abril. Y mirar si en 2027 hace falta el K-ETA coreano, unos 7 € por internet.</p>
+
+  
+</section>
+
+<!-- ============ 5 MONGOLIA ============ -->
+<section class="stage">
+  <div class="stage-head">
+    <div class="num">05</div>
+    <h2>Mongolia</h2>
+  </div>
+  <p class="when">20 JUNIO → 3 AGOSTO · ~6 SEMANAS · MOTOS DE PASTOR</p>
+
+  <p><b>Cuarenta y cinco días, y por eso entra Khövsgöl.</b> Unos 2.000 km por la estepa central y el norte, en dieciséis jornadas de dos o tres horas — o sea, veintinueve días sin tocar la moto. Ni Gobi ni Altái: quedan lejos y obligarían a etapas largas de puro trámite.</p>
+
+  <figure>
+    <div class="mapbox">
+      <svg viewBox="0 0 400 165" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mapa esquemático de Mongolia con el circuito central">
+        <g stroke="#ECE4D2" stroke-opacity=".07" stroke-width="1">
+          <line x1="99" y1="5" x2="99" y2="160"/>
+          <line x1="209" y1="5" x2="209" y2="160"/>
+          <line x1="319" y1="5" x2="319" y2="160"/>
+          <line x1="15" y1="34" x2="385" y2="34"/>
+          <line x1="15" y1="90" x2="385" y2="90"/>
+        </g>
+
+        <polygon fill="#1C3348" stroke="#6FC0B4" stroke-opacity=".45" stroke-width="1.1" stroke-linejoin="round"
+          points="20,37 39,33 66,19 99,28 132,23 159,9 187,24 220,24 248,35 286,33 325,51 350,51 373,64 352,77 319,78 286,85 264,108 237,113 209,120 165,113 127,107 99,90 66,81 50,77 28,51"/>
+
+        <path d="M230,51 L207,54 L185,58 L172,57 L151,47 L159,17 L196,32 L230,51" fill="none" stroke="#E4573D" stroke-width="1.8" stroke-dasharray="3 4" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".9"/>
+
+        <g font-family="ui-monospace,Menlo,monospace" font-size="9" font-weight="700" text-anchor="middle">
+          <circle cx="230" cy="51" r="8" fill="#ECE4D2"/><text x="230" y="54" fill="#0C1B2A">1</text>
+          <circle cx="207" cy="54" r="8" fill="#E4573D"/><text x="207" y="57" fill="#0C1B2A">2</text>
+          <circle cx="185" cy="58" r="8" fill="#E4573D"/><text x="185" y="61" fill="#0C1B2A">3</text>
+          <circle cx="172" cy="57" r="8" fill="#E4573D"/><text x="172" y="60" fill="#0C1B2A">4</text>
+          <circle cx="151" cy="47" r="8" fill="#E4573D"/><text x="151" y="50" fill="#0C1B2A">5</text>
+          <circle cx="159" cy="17" r="8" fill="#E4573D"/><text x="159" y="20" fill="#0C1B2A">6</text>
+          <circle cx="196" cy="32" r="8" fill="#E4573D"/><text x="196" y="35" fill="#0C1B2A">7</text>
+        </g>
+      </svg>
+      <div class="legend">
+        <div><span class="k">1</span> <b>Ulán Bator</b> · motos y equipo</div>
+        <div><span class="k">2</span> <b>Hustai y Ögii</b> · caballos y lago</div>
+        <div><span class="k">3</span> <b>Kharkhorin</b> · valle del Orkhon</div>
+        <div><span class="k">4</span> <b>Tsenkher</b> · termas</div>
+        <div><span class="k">5</span> <b>Terkhiin Tsagaan</b> · lago y volcanes</div>
+        <div><span class="k">6</span> <b>Khövsgöl</b> · el lago grande</div>
+        <div><span class="k">7</span> <b>Amarbayasgalant</b> · monasterio</div>
+      </div>
+    </div>
+    <figcaption>MAPA ESQUEMÁTICO · ~2.000 KM EN CIRCUITO</figcaption>
+  </figure>
+
+  <div class="weeks">
+    <div class="wk">
+      <p class="wk-label">Días 1–5</p>
+      <p class="wk-title">Ulán Bator y arranque suave</p>
+      <p>Alquiler de las motos y del equipo de acampada —tienda, sacos, esterillas y hornillo—, compra de lo que falte y unos días de ciudad. Buena parte de las noches serán en tienda: en Mongolia la acampada libre es gratis y normal. El Naadam de Ulán Bator es del 11 al 15 de julio de 2027, y para entonces estaremos en Arkhangai. Mejor así: la provincia celebra su propio Naadam en Tsetserleg, que está en la ruta, y en 2027 arranca sobre el 10 de julio. Lucha, tiro con arco y carreras de caballos de niños, con menos gente y más ambiente local. Basta con llegar a Tsetserleg tres o cuatro días más tarde de lo previsto.</p>
+      <p>Primera salida corta a Terelj, a una hora de la ciudad, para probar las motos y que ella coja el punto a la pista antes de meterse en serio.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">Días 6–11</p>
+      <p class="wk-title">Hacia Kharkhorin, en etapas cortas</p>
+      <p>Los 380 km hasta Kharkhorin se parten en tres jornadas de dos horas: parque de Hustai, con los últimos caballos salvajes del mundo; el lago Ögii; y llegada a la antigua capital de Gengis Kan.</p>
+      <p>Nada de tiradas largas. Se llega a media mañana y queda el día entero por delante.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">Días 12–17</p>
+      <p class="wk-title">Valle del Orkhon y termas de Tsenkher</p>
+      <p>Base en el valle del Orkhon con la cascada, que es una salida de ida y vuelta sin equipaje. Después, dos horas hasta las termas de Tsenkher y parada en Tsetserleg.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">Días 18–24</p>
+      <p class="wk-title">Terkhiin Tsagaan</p>
+      <p>El lago blanco entre conos volcánicos, a dos etapas cortas de Tsenkher. Caballos, caminatas y noches en campamentos de gers.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">Días 25–31</p>
+      <p class="wk-title">Subida al norte, hacia Khövsgöl</p>
+      <p>Tres o cuatro etapas cortas cruzando hacia Mörön, capital de provincia y buen sitio para reabastecerse. Es el tramo que los 30 días no permitían y que los 45 recuperan.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">Días 32–38</p>
+      <p class="wk-title">Khövsgöl, quietos</p>
+      <p>Un lago inmenso pegado a Siberia, con bosque en las orillas y agua transparente. Aquí no se conduce: una semana entera en el mismo sitio, que es lo que hace que 45 días sean descanso y no una paliza más larga.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">Días 39–45</p>
+      <p class="wk-title">Vuelta por Amarbayasgalant y colchón</p>
+      <p>Regreso hacia el este pasando por Erdenet y el monasterio de Amarbayasgalant, uno de los pocos que sobrevivieron a las purgas de los años treinta. Son seis etapas cortas con algo que ver por el camino, en vez de puro trámite.</p>
+      <p>Y <b>cuatro días de margen</b> al final para averías, mal tiempo o quedarse más en algún sitio. En Mongolia el colchón no es opcional.</p>
+    </div>
+  </div>
+
+  <div class="why">
+    <h3>Por qué aquí y por qué ahora</h3>
+    <p>No hay alternativa. Mongolia es transitable de junio a agosto y punto: en mayo aún hay barro y deshielo, en septiembre entra el frío. Si Mongolia está en el viaje, tiene que ser exactamente aquí.</p>
+    <p>Llegamos además con seis semanas de Vietnam y la Cordillera de rodaje, que es justo lo que hace falta para disfrutarlo en vez de padecerlo.</p>
+  </div>
+
+  <p class="flag"><b>Las motos:</b> Shineray de 200cc, las que montan los pastores. Los operadores avisan de que se averían mucho — cierto, pero son también las más fáciles de arreglar y las únicas con repuestos en cualquier pueblo. Y son ligeras, bajas y lentas, que es exactamente lo que conviene con medio año de carné.</p>
+
+  
+  
+  <p class="flag"><b>El riesgo real no es la moto, es dónde te rompes.</b> La cobertura móvil desaparece a una hora de las ciudades y las gasolineras están a cientos de kilómetros unas de otras. Por eso el circuito central y no el Gobi: allí una avería significa esperar a un pastor, no una emergencia. Comunicador satélite obligatorio. Y el carné está en duda: Exteriores dice que basta el permiso internacional, pero la ley mongola habla de países del Convenio de Viena, y España no lo es. Lo decide la aseguradora: en diciembre se le pregunta por escrito. Si cubre, motos; si no, furgoneta con conductor en los tramos sin autobús y rutas a caballo. Detalle en el documento de la moto.</p>
+</section>
+
+<!-- ============ 6 JAPÓN ============ -->
+<section class="stage">
+  <div class="stage-head">
+    <div class="num">06</div>
+    <h2>Japón</h2>
+  </div>
+  <p class="when">4 DE AGOSTO → 12 DE OCTUBRE · ~10 SEMANAS · COCHE Y TREN</p>
+
+  <p><b>Bajar al ritmo al que el país se enfría.</b> Agosto arriba del todo en Hokkaido con coche, septiembre en montaña y norte, octubre en las ciudades cuando afloja el calor y llega el color. En vez de esperar al otoño, lo perseguimos de arriba abajo.</p>
+
+  <figure>
+    <div class="mapbox">
+      <svg viewBox="0 0 400 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mapa esquemático de Japón con la bajada en tres tiempos">
+        <g stroke="#ECE4D2" stroke-opacity=".07" stroke-width="1">
+          <line x1="120" y1="10" x2="120" y2="410"/>
+          <line x1="220" y1="10" x2="220" y2="410"/>
+          <line x1="320" y1="10" x2="320" y2="410"/>
+          <line x1="20" y1="80" x2="380" y2="80"/>
+          <line x1="20" y1="180" x2="380" y2="180"/>
+          <line x1="20" y1="280" x2="380" y2="280"/>
+          <line x1="20" y1="380" x2="380" y2="380"/>
+        </g>
+
+        <g fill="#1C3348" stroke="#6FC0B4" stroke-opacity=".45" stroke-width="1.1" stroke-linejoin="round">
+          <!-- Hokkaido -->
+          <polygon points="252,20 296,30 320,58 300,84 268,96 240,88 214,66 218,40"/>
+          <!-- Honshu -->
+          <polygon points="246,116 276,132 288,158 262,178 232,196 200,214 168,232 140,246 112,258 92,276 74,290 60,282 78,262 100,244 132,228 164,210 196,190 222,168 236,148 226,128"/>
+          <!-- Shikoku -->
+          <polygon points="106,292 138,286 142,300 110,306"/>
+          <!-- Kyushu -->
+          <polygon points="52,300 78,306 82,336 62,356 42,340 38,314"/>
+        </g>
+
+        <path d="M268,52 L246,120 L214,178 L160,222 L110,262" fill="none" stroke="#E4573D" stroke-width="1.8" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".9"/>
+
+        <g font-family="ui-monospace,Menlo,monospace" font-size="10.5" font-weight="700" text-anchor="middle">
+          <circle cx="268" cy="52" r="9.5" fill="#E4573D"/><text x="268" y="56" fill="#0C1B2A">1</text>
+          <circle cx="246" cy="120" r="9.5" fill="#E4573D"/><text x="246" y="124" fill="#0C1B2A">2</text>
+          <circle cx="214" cy="178" r="9.5" fill="#E4573D"/><text x="214" y="182" fill="#0C1B2A">3</text>
+          <circle cx="160" cy="222" r="9.5" fill="#E4573D"/><text x="160" y="226" fill="#0C1B2A">4</text>
+          <circle cx="110" cy="262" r="9.5" fill="#ECE4D2"/><text x="110" y="266" fill="#0C1B2A">5</text>
+        </g>
+
+        <g font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#93A6B6">
+          <text x="330" y="120">AGOSTO</text>
+          <text x="330" y="200">SEPT.</text>
+          <text x="330" y="290">OCT.</text>
+        </g>
+      </svg>
+      <div class="legend">
+        <div><span class="k">1</span> <b>Hokkaido</b> · coche, un mes</div>
+        <div><span class="k">2</span> <b>Tohoku</b> · norte vacío</div>
+        <div><span class="k">3</span> <b>Alpes japoneses</b> · a 1.500 m</div>
+        <div><span class="k">4</span> <b>Kioto y Kanazawa</b> · otoño</div>
+        <div><span class="k">5</span> <b>Osaka</b> · salida</div>
+      </div>
+    </div>
+    <figcaption>MAPA ESQUEMÁTICO · BAJADA EN TRES TIEMPOS</figcaption>
+  </figure>
+
+  <div class="weeks">
+    <div class="wk">
+      <p class="wk-label">Semanas 1–4 · agosto</p>
+      <p class="wk-title">Hokkaido en coche</p>
+      <p>Un mes con coche de alquiler contratado por meses, moviéndonos despacio por la parte rural: Furano y Biei, Daisetsuzan, la península de Shiretoko, los lagos de Akan. Campings, <i>michi-no-eki</i> para dormir en el coche y <i>rider houses</i>, que son una institución local de alojamiento mínimo y baratísimo.</p>
+      <p>Es también la única parte del viaje donde conducimos por el placer de conducir sin que sea una moto.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">Semanas 5–7 · septiembre</p>
+      <p class="wk-title">Tohoku y los Alpes</p>
+      <p>Aquí bajamos en altitud antes que en latitud, porque el centro de Japón en septiembre sigue rondando los 30 °C con humedad. Tohoku está varios grados por debajo, vacío y barato. Y los Alpes —Nagano, Takayama, el valle del Kiso, Kamikōchi— están a 1.000-1.500 m, así que se está fresco de verdad.</p>
+      <p>Ventaja añadida: el <i>koyo</i> empieza ahí arriba a finales de septiembre, antes que en ningún otro sitio de Honshu.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">Semanas 8–10 · finales de septiembre y octubre</p>
+      <p class="wk-title">Ciudades y otoño</p>
+      <p>Ahora sí, abajo: Kanazawa, Kioto, Osaka. Octubre ronda los 23 °C, seco y con el otoño entrando. Bases largas de una o dos semanas en vez de saltar cada tres días, con tren regional para moverse. Salida desde Osaka.</p>
+    </div>
+  </div>
+
+  <div class="why">
+    <h3>Por qué aquí y por qué ahora</h3>
+    <p>Septiembre y octubre son la mejor época del año en el archipiélago: se acabó el bochorno, empieza el <i>koyo</i> y las carreteras están vacías. Es también el premio — después de Mongolia, un país donde todo funciona. Noventa días sin visado.</p>
+    <p>Diez semanas dan para hacerlo despacio sin agobios. El presupuesto cuenta con unos veinte días de workaway aquí, porque es donde más se ahorra, <b>pero en Japón es ilegal</b>: con estatus de turista, trabajar a cambio de cama y comida cuenta como trabajo remunerado, y la sanción puede ser deportación con cinco años sin poder volver. Inmigración pregunta a quien entra para estancias largas. Es además donde cada día de más cuesta más de todo el viaje, así que si hay que ajustar el presupuesto sobre la marcha, es el primero de donde recortar.</p>
+  </div>
+
+  <p class="flag"><b>Aquí el coche gana a la moto,</b> y es el único sitio del viaje donde pasa. Es más barato, cabe el equipaje, aguanta la lluvia de Hokkaido y lo conducimos los dos. Sobre todo: <b>no depende del A2 en absoluto.</b></p>
+
+  <p class="flag"><b>El truco del mes:</b> alquilar por días sale carísimo comparado con contratar mensual — la diferencia en un mes de Hokkaido son cientos de euros. Cifras exactas, seguro CDW y límites de kilometraje, en el documento de la moto.</p>
+
+  <p class="flag"><b>El problema de agosto:</b> en Hokkaido la temporada alta abarca todo julio y agosto, y julio llega a los 140 $ diarios de media, más del doble de la media anual. Agosto anda parecido. Se compensa contratando el mes con antelación en vez de ir alquilando sobre la marcha.</p>
+
+  <p class="flag"><b>Trenes:</b> el JR Pass nacional se ha puesto muy caro y para viaje lento sale mal — compensan más los pases regionales y los billetes sueltos. Si vamos en trenes locales, mirar el Seishun 18 Kippu, que es baratísimo, aunque tiene periodos de validez concretos y las condiciones han cambiado hace poco.</p>
+
+  <p class="flag"><b>Osos:</b> 2025 fue el peor año registrado en Japón, con 13 muertos, y 2026 va igual o peor, sobre todo en Tohoku y Hokkaido. No cambia la ruta, pero sí la forma de acampar y caminar: espray antiosos, cascabel, nada de comida en la tienda, y evitar el amanecer y el atardecer en el bosque.</p>
+
+  <p class="flag"><b>Tifones:</b> agosto y septiembre son el pico de la temporada. No suele arruinar un viaje largo, pero obliga a mover días sueltos — nada de encadenar reservas rígidas.</p>
+
+  
+</section>
+
+<!-- ============ 7 YUNNAN ============ -->
+<section class="stage">
+  <div class="stage-head">
+    <div class="num">07</div>
+    <h2>Yunnan · China</h2>
+  </div>
+  <p class="when">13 DE OCTUBRE → 12 DE NOVIEMBRE · 30 DÍAS EXACTOS · TREN Y AUTOBÚS</p>
+
+  <p><b>Una escalera de altitud, y luego una bajada.</b> Del norte, que es lo que nos llama, subiendo despacio de 1.900 a 3.300 m — y con la última semana descendiendo a propósito, para no terminar diez meses de viaje pasando frío y peleándonos con un autobús.</p>
+
+  <figure>
+    <div class="mapbox">
+      <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mapa esquemático del norte de Yunnan con la escalera de altitud">
+        <g stroke="#ECE4D2" stroke-opacity=".07" stroke-width="1">
+          <line x1="110" y1="10" x2="110" y2="290"/>
+          <line x1="220" y1="10" x2="220" y2="290"/>
+          <line x1="330" y1="10" x2="330" y2="290"/>
+          <line x1="20" y1="70" x2="380" y2="70"/>
+          <line x1="20" y1="160" x2="380" y2="160"/>
+          <line x1="20" y1="250" x2="380" y2="250"/>
+        </g>
+
+        <polygon fill="#1C3348" stroke="#6FC0B4" stroke-opacity=".45" stroke-width="1.1" stroke-linejoin="round"
+          points="72,44 118,26 160,48 206,38 246,62 290,58 330,88 348,130 330,176 344,222 306,258 254,272 200,262 156,276 112,258 84,220 96,176 68,140 58,96"/>
+
+        <path d="M96,214 L120,166 L134,124 L166,96 L196,74 L238,62 L262,44" fill="none" stroke="#E4573D" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".9"/>
+        <path d="M262,44 C210,54 150,140 108,206" fill="none" stroke="#6FC0B4" stroke-width="1.6" stroke-dasharray="3 5" stroke-linecap="round" stroke-opacity=".8"/>
+
+        <g font-family="ui-monospace,Menlo,monospace" font-size="10.5" font-weight="700" text-anchor="middle">
+          <circle cx="96" cy="214" r="9.5" fill="#ECE4D2"/><text x="96" y="218" fill="#0C1B2A">1</text>
+          <circle cx="120" cy="166" r="9.5" fill="#E4573D"/><text x="120" y="170" fill="#0C1B2A">2</text>
+          <circle cx="134" cy="124" r="9.5" fill="#E4573D"/><text x="134" y="128" fill="#0C1B2A">3</text>
+          <circle cx="166" cy="96" r="9.5" fill="#E4573D"/><text x="166" y="100" fill="#0C1B2A">4</text>
+          <circle cx="196" cy="74" r="9.5" fill="#E4573D"/><text x="196" y="78" fill="#0C1B2A">5</text>
+          <circle cx="238" cy="62" r="9.5" fill="#E4573D"/><text x="238" y="66" fill="#0C1B2A">6</text>
+          <circle cx="262" cy="44" r="9.5" fill="#E4573D"/><text x="262" y="48" fill="#0C1B2A">7</text>
+        </g>
+
+        <g font-family="ui-monospace,Menlo,monospace" font-size="9.5" fill="#93A6B6">
+          <line x1="292" y1="150" x2="312" y2="150" stroke="#6FC0B4" stroke-width="1.6" stroke-dasharray="3 5"/>
+          <text x="318" y="153" text-anchor="start">bajada final</text>
+        </g>
+      </svg>
+      <div class="legend">
+        <div><span class="k">1</span> <b>Kunming</b> · 1.900 m, entrada</div>
+        <div><span class="k">2</span> <b>Dali</b> · 1.900 m, lago Erhai</div>
+        <div><span class="k">3</span> <b>Shaxi</b> · 2.100 m, Ruta del Té</div>
+        <div><span class="k">4</span> <b>Lijiang</b> · 2.400 m</div>
+        <div><span class="k">5</span> <b>Salto del Tigre</b> · sendero alto</div>
+        <div><span class="k">6</span> <b>Shangri-La</b> · 3.200 m</div>
+        <div><span class="k">7</span> <b>Deqin</b> · 3.300 m, Meili y Yubeng</div>
+      </div>
+    </div>
+    <figcaption>MAPA ESQUEMÁTICO · SUBIDA DE 1.900 A 3.300 M</figcaption>
+  </figure>
+
+  <div class="weeks">
+    <div class="wk">
+      <p class="wk-label">Semanas 1–2</p>
+      <p class="wk-title">Kunming, Dali y Shaxi</p>
+      <p>Entrada por Kunming y subida suave. Dali con el lago Erhai, Xizhou y la cultura bai. Y Shaxi, un pueblo caravanero de la Ruta del Té y los Caballos que sigue siendo tranquilo, al contrario que lo que viene después.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">Semana 3</p>
+      <p class="wk-title">Lijiang y el Salto del Tigre</p>
+      <p>Lijiang durmiendo en Baisha o Shuhe, no en el casco viejo, que es un parque temático. Y la garganta del Salto del Tigre por el sendero alto, dos o tres días caminando — finales de octubre es seco y despejado, la mejor época.</p>
+      <p>De ahí a Shangri-La, en tren: la línea desde Lijiang abrió en 2023 y hace el salto en hora y veinte. Songzanlin, Napahai, y aclimatación antes de subir más.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">Semana 4</p>
+      <p class="wk-title">Deqin, el Meili y Yubeng</p>
+      <p>El punto más alto y el remate del viaje. Primeros de noviembre es de los mejores momentos del año para ver el Meili —el macizo sagrado tibetano coronado por el Kawagebo, 6.740 m— desde el mirador del templo de Feilai. Sin garantías, pero es la mejor oportunidad que hay.</p>
+      <p>Y desde ahí el trek de Yubeng: cuatro días entre glaciares y aldeas, con una primera etapa de 13 km y 1.070 m de subida.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">Últimos días</p>
+      <p class="wk-title">La bajada</p>
+      <p>Vuelta a Lijiang o Dali. Altitud baja, temperatura amable, ningún plan. Una semana de descompresión después de diez meses fuera, y vuelo desde Kunming a Bangkok el 12 de noviembre.</p>
+      <p>No es relleno: es la respuesta a cómo se termina un viaje así. No con el pico, sino aterrizando despacio.</p>
+    </div>
+  </div>
+
+  <div class="why">
+    <h3>Por qué aquí y por qué ahora</h3>
+    <p>De mediados de octubre a mediados de noviembre Yunnan está seco y despejado, su mejor época, con buenas posibilidades de ver el Meili y el otoño en los bosques del norte. Y lo limitamos a Yunnan por una razón concreta: la entrada sin visado para españoles es de 30 días, así que en vez de estirar el país entero mal, hacemos una región bien.</p>
+  </div>
+
+  <p class="flag"><b>Por qué Deqin no puede ser lo último:</b> la nieve y el hielo pueden cerrar la carretera Yunnan-Tíbet sin previo aviso a partir de mediados de noviembre, sobre todo cerca de Deqin y en el cruce de Benzilan. Entrando el 13 de octubre, Deqin cae a primeros de noviembre, por delante de las nevadas — una ventaja más de haber adelantado Yunnan. Los pasos altos se cierran y comprar transporte no reembolsable es una apuesta. Quedarse atrapado allí con el vuelo a casa comprado, después de diez meses, sería un final horrible. De ahí la semana de bajada: además de ser agradable, es el colchón.</p>
+
+  <p class="flag"><b>La ropa se compra allí y se deja allí.</b> En Shangri-La y Deqin a primeros de noviembre ya hiela de noche, y venimos de cuatro meses de trópico. Lijiang y Shangri-La están llenas de tiendas de montaña baratas: sale mejor comprar plumas y capas al llegar que arrastrarlas desde Filipinas.</p>
+
+  <p class="flag"><b>La SIM:</b> China Mobile es el único operador con cobertura en el sendero de la garganta y en la subida a Deqin. Se compra en el aeropuerto de Kunming con el pasaporte, en cinco minutos y por casi nada.</p>
+
+  
+  
+</section>
+
+<!-- ============ 8 TAILANDIA ============ -->
+<section class="stage">
+  <div class="stage-head">
+    <div class="num">08</div>
+    <h2>Tailandia</h2>
+  </div>
+  <p class="when">12 DE NOVIEMBRE → 20 DE DICIEMBRE · ~5,5 SEMANAS · SIN PLAN</p>
+
+  <p><b>Playa barata y nada más.</b> Cinco semanas y media quietos en el mar de Andamán para cerrar once meses de movimiento, con dos de voluntariado por medio, y en casa para Navidad.</p>
+
+  <figure>
+    <div class="mapbox">
+      <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mapa esquemático del sur de Tailandia con las islas del Andamán">
+        <g stroke="#ECE4D2" stroke-opacity=".07" stroke-width="1">
+          <line x1="83" y1="15" x2="83" y2="485"/>
+          <line x1="193" y1="15" x2="193" y2="485"/>
+          <line x1="303" y1="15" x2="303" y2="485"/>
+          <line x1="20" y1="99" x2="340" y2="99"/>
+          <line x1="20" y1="209" x2="340" y2="209"/>
+          <line x1="20" y1="319" x2="340" y2="319"/>
+          <line x1="20" y1="429" x2="340" y2="429"/>
+        </g>
+
+        <polygon fill="#1C3348" stroke="#6FC0B4" stroke-opacity=".45" stroke-width="1.1" stroke-linejoin="round"
+          points="85,143 72,209 82,264 72,319 77,363 72,380 110,429 143,451 171,457 198,435 220,396 182,352 160,308 138,264 127,209 143,154 165,121 198,77 215,55 176,33 143,66 121,121 99,132"/>
+
+        <g fill="#1C3348" stroke="#6FC0B4" stroke-opacity=".45" stroke-width="1">
+          <ellipse cx="70" cy="278" rx="9" ry="13"/>
+          <ellipse cx="60" cy="380" rx="10" ry="16"/>
+          <ellipse cx="98" cy="378" rx="6" ry="8"/>
+          <ellipse cx="110" cy="408" rx="6" ry="12"/>
+        </g>
+
+        <path d="M192,58 L90,266 L78,278" fill="none" stroke="#E4573D" stroke-width="1.8" stroke-dasharray="4 5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".9"/>
+        <path d="M192,58 C150,200 120,300 105,372" fill="none" stroke="#6FC0B4" stroke-width="1.4" stroke-dasharray="2 6" stroke-linecap="round" stroke-opacity=".75"/>
+
+        <g font-family="ui-monospace,Menlo,monospace" font-size="10.5" font-weight="700" text-anchor="middle">
+          <circle cx="192" cy="58" r="9.5" fill="#ECE4D2"/><text x="192" y="62" fill="#0C1B2A">1</text>
+          <circle cx="78" cy="278" r="9.5" fill="#E4573D"/><text x="78" y="282" fill="#0C1B2A">2</text>
+          <circle cx="105" cy="372" r="9.5" fill="#6FC0B4"/><text x="105" y="376" fill="#0C1B2A">3</text>
+          <circle cx="116" cy="410" r="9.5" fill="#6FC0B4"/><text x="116" y="414" fill="#0C1B2A">4</text>
+        </g>
+
+        <g font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#93A6B6">
+          <line x1="240" y1="250" x2="262" y2="250" stroke="#E4573D" stroke-width="1.8" stroke-dasharray="4 5"/>
+          <text x="268" y="253" text-anchor="start">primera opción</text>
+          <line x1="240" y1="272" x2="262" y2="272" stroke="#6FC0B4" stroke-width="1.4" stroke-dasharray="2 6"/>
+          <text x="268" y="275" text-anchor="start">alternativas</text>
+        </g>
+      </svg>
+      <div class="legend">
+        <div><span class="k">1</span> <b>Bangkok</b> · llegada y salida</div>
+        <div><span class="k">2</span> <b>Koh Phayam</b> · vía Ranong</div>
+        <div><span class="k">3</span> <b>Koh Jum</b> · vía Krabi</div>
+        <div><span class="k">4</span> <b>Koh Lanta</b> · más opciones</div>
+      </div>
+    </div>
+    <figcaption>MAPA ESQUEMÁTICO · COSTA DE ANDAMÁN</figcaption>
+  </figure>
+
+  <div class="weeks">
+    <div class="wk">
+      <p class="wk-label">Semana 1</p>
+      <p class="wk-title">Llegada y elección de isla</p>
+      <p>Kunming a Bangkok en directo — hay 42 vuelos semanales y son dos horas y media. De ahí a Ranong para Koh Phayam, o a Krabi para Koh Jum y Lanta. Un par de días de Bangkok por el camino si apetece.</p>
+      <p><b>Koh Phayam</b> es la primera opción: pegada a la frontera birmana, sin coches —solo motos, bicis y senderos de arena entre selva y plantaciones de anacardos—, con bungalows frente al mar entre 500 y 800 baht, unos 15–25 €. Hace poco que tienen electricidad 24 horas y el wifi va regular, que para semanas de no hacer nada es justo lo que buscamos.</p>
+    </div>
+
+    <div class="wk">
+      <p class="wk-label">Semanas 2–6</p>
+      <p class="wk-title">Quietos, y dos semanas de voluntariado</p>
+      <p>Playa, arrecife y no hacer nada, con unos quince días de workaway en un bungalow o una escuela de buceo de la misma costa. Una moto de isla para dar vueltas y poco más. Negociando tarifa semanal o mensual en el mismo bungalow, que es donde baja el precio de verdad — no eligiendo la isla.</p>
+      <p>Vuelta desde Bangkok antes del 20 de diciembre, que es cuando los precios se disparan.</p>
+    </div>
+  </div>
+
+  <div class="why">
+    <h3>Por qué aquí y por qué ahora</h3>
+    <p>De mediados de noviembre a diciembre arranca la estación seca en el mar de Andamán — cielo despejado y mar en calma, con algún chaparrón todavía las dos primeras semanas a cambio de precios de temporada baja. Y después de diez meses moviéndonos constantemente, estar quietos en un sitio bonito es probablemente lo que más falta nos va a hacer.</p>
+    <p>Hay además un argumento práctico: volver a España desde Bangkok es mucho más barato y frecuente que desde Kunming. El desvío se paga en parte solo con el ahorro del billete de vuelta.</p>
+  </div>
+
+  <p class="flag"><b>El 20 de diciembre no es arbitrario.</b> Los precios se disparan a partir de esa fecha y en Navidad se van al doble. Ojo con no confundir costas: el lado del golfo —Koh Samui, Koh Tao— está peor en noviembre y diciembre.</p>
+
+  <p class="flag"><b>Las alternativas:</b> <b>Koh Jum</b>, entre Krabi y Koh Lanta, con bungalows de 400 a 700 baht, comida en la playa por menos de 100, sin tours organizados ni vida nocturna ni 7-Eleven. Y <b>Koh Lanta</b> si queremos más variedad y competencia, aunque en diciembre sale más cara. Lo que hay que evitar es Phuket, Samui y Krabi ciudad.</p>
+
+  <p class="flag"><b>Cuánto:</b> las islas baratas se mueven en 20–30 $ al día por persona contando habitación, comida local y transporte. Para dos personas y cinco semanas y media, con quince días de voluntariado dentro, unos 1.200 € — poco para cerrar once meses de viaje. Vuelos con China Eastern, Kunming Airlines, Thai Airways y Thai AirAsia.</p>
+
+  <p class="flag"><b>Visado:</b> desde el 15 de septiembre de 2026 la exención para españoles es de <b>30 días</b>, no 60. Y vienen dos condiciones con ella: <b>el billete de salida tiene que estar dentro de esos 30 días</b>, igual que en Filipinas —la aerolínea lo comprueba en Kunming—, y pueden pedir 20.000 baht por persona en efectivo o equivalente. Nosotros estamos 38 días. La forma limpia es el visado de turista TR por internet en thaievisa.go.th: 60 días, unos 35 € por cabeza, y el billete de vuelta del 20 de diciembre sirve tal cual. Se pide desde Japón, entre finales de agosto y septiembre. Si no sale, prórroga de 30 en Inmigración, 1.900 baht. Detalle en el documento de visados. La tarjeta digital de llegada, la TDAC, se rellena antes de volar.</p>
+
+  <p class="flag"><b>Alternativas si Tailandia sale cara:</b> Phu Quoc en Vietnam, también en estación seca y más barato, con directos desde Bangkok todo el año. O Camboya —Koh Rong Sanloem, Kep, Kampot—, que es lo más barato de la región y también seco en diciembre.</p>
+</section>
+
+<!-- ============ PRESUPUESTO ============ -->
+<section class="close">
+  <h3>El presupuesto</h3>
+  <p>Solo gastos <b>del viaje</b>: alojamiento, comida, transporte dentro de cada país, alquileres, actividades, vuelos y seguro. Fuera queda todo lo previo a salir — carné, equipación, mochilas, vacunas.</p>
+
+  <p>Estos son los números del plan que seguimos: hostales y habitaciones baratas, comida local, y <b>35 días de workaway contados solo en Japón y Tailandia</b>, que es donde caben sin tocar la ruta. Si sale alguno en Filipinas, Taiwán o Vietnam, es margen. Los días son los del calendario real desde el vuelo del 21 de enero. El plan original, con hoteles normales y sin workaway, salía por 45.438 €.</p>
+
+  <table class="lic">
+    <tr><td class="c"><b>63 €/día</b></td><td><span class="country">Filipinas · 34 días juntos · 2.130 €</span>Cuatro vuelos internos, el esnórquel con ballena en Donsol y scooters sueltos. El buceo va aparte porque cada uno hace el suyo, y los doce días por separado también.</td></tr>
+    <tr><td class="c"><b>74 €/día</b></td><td><span class="country">Taiwán · 28 días · 2.074 €</span>Caro de dormir y barato de comer. Poco extra: scooters sueltos, ferry a Isla Verde y algún tren rápido.</td></tr>
+    <tr><td class="c"><b>61 €/día</b></td><td><span class="country">Vietnam · 42 días · 2.560 €</span>Dos 50 cc por unos 700 €, recuperando unos 450 al venderlas, más casco, guantes y chaqueta, y seis trayectos con las motos en tren o autobús. <b>El día de más más barato del viaje: 30 €.</b></td></tr>
+    <tr><td class="c"><b>95 €/día</b></td><td><span class="country">Borneo · 29 días · 2.756 €</span><b>El más caro por día.</b> El lodge del Kinabatangan, tres noches en Danum y el buceo, concentrados en un mes. Es el precio de ver fauna salvaje sin pasar por sitios con animales cautivos.</td></tr>
+    <tr><td class="c"><b>64 €/día</b></td><td><span class="country">Mongolia · 45 días · 2.865 €</span>Durmiendo en tienda unas 25 de las 45 noches, vivir sale por 25 € al día los dos. Lo que pesa son las motos: <b>1.040 € por cuarenta días, y eso corre cada día</b>, no es un pago fijo. Un día de más acampando cuesta 42 €; en ger camp, 62.</td></tr>
+    <tr><td class="c"><b>69 €/día</b></td><td><span class="country">Japón · 70 días · 4.850 €</span>Diez semanas con veinte días de workaway dentro, que es donde más rinde: cada uno ahorra 52 €. Coche contratado por meses en Hokkaido. Sigue siendo el tramo más grande de la cuenta y la palanca si hay que ajustar.</td></tr>
+    <tr><td class="c"><b>64 €/día</b></td><td><span class="country">Yunnan · 30 días · 1.930 €</span>Barato de dormir y de comer, pero las entradas a parques en China suben la cuenta más de lo que uno espera. Treinta días de visado: no se puede alargar.</td></tr>
+    <tr><td class="c"><b>32 €/día</b></td><td><span class="country">Tailandia · 38 días · 1.206 €</span><b>El tramo más barato del viaje</b>, y encima el final. Quince de los 38 días son de voluntariado.</td></tr>
+  </table>
+
+  <div class="why">
+    <h3>El total</h3>
+    <p>Ocho países juntos: <b>20.371 €</b>. Lo de cada uno por su lado en Filipinas: <b>2.320 €</b>. Vuelos internacionales: <b>4.080 €</b>. Seguro, visados, SIMs, comisiones y los cuatro días de Seúl: <b>3.390 €</b>. Más un 12 % de imprevistos, <b>3.619 €</b>.</p>
+    <p style="font-family:var(--display);font-size:24px;line-height:1.25;margin:16px 0 10px;color:var(--buoy)">33.780 € los dos</p>
+    <p>Son 334 días, del 21 de enero al 20 de diciembre: <b>101 € al día entre los dos, 51 € por persona.</b></p>
+    <p>Sobre los 30.000 € de fondo común nos pasamos en <b>3.780 €</b>. Cabe en lo que podemos poner entre los dos, pero sin holgura. El margen está en lo que no hemos contado: cada día de workaway que salga fuera de Japón y Tailandia ahorra entre 22 y 50 €.</p>
+    <p><b>Y hay un riesgo dentro de la cifra:</b> los 35 días de workaway que la abaratan son justo en Japón y Tailandia, los dos países donde el voluntariado a cambio de alojamiento es ilegal con estatus de turista y se persigue más. Sin ellos, el total sube unos 1.400 €.</p>
+  </div>
+
+  <p class="flag"><b>Dónde salen baratos los días y dónde caros.</b> Para decidir si alargar o acortar no vale la media de arriba, porque los lodges, los vuelos internos y los cursos de buceo no cambian porque te quedes una semana más. Lo que cuesta <i>un día de más</i>: Vietnam 30 €, Tailandia 32, Yunnan 36 (pero el visado no deja pasar de 30 días), Filipinas 40, Mongolia 42 acampando y 62 en ger camp, Borneo 44, Taiwán 58, Japón 60. Un día de workaway, 8 € en cualquiera de ellos.</p>
+
+  <h3>Y cuando cada uno va por su lado</h3>
+  <p>Hay dos momentos en Filipinas donde las cuentas dejan de ser idénticas: <b>el buceo</b>, porque ella tiene el Advanced y él se saca allí el Open Water y el Advanced, y <b>las dos últimas semanas</b>, cuando cada uno se va por su lado. Estos gastos no están dentro del diario compartido.</p>
+
+  <table class="lic">
+    <tr><td class="c"><span class="tag t-baja">Ella</span></td><td><span class="country">Buceo · 300 €</span>Ya tiene el Advanced, así que va en grupo con divemaster: cuatro inmersiones de tiburón zorro y los pecios profundos de Coron.</td></tr>
+    <tr><td class="c"><span class="tag t-media">Él</span></td><td><span class="country">Buceo · 1.000 €</span>Cursos de Open Water y Advanced seguidos en Malapascua, las cuatro inmersiones de tiburón zorro y los pecios profundos de Coron, ya con ella.</td></tr>
+    <tr><td class="c"><span class="tag t-baja">Ella</span></td><td><span class="country">12 días separados · 500 €</span>Expedición en barco de Coron a El Nido, más ferries de Palawan, alojamiento individual y comida.</td></tr>
+    <tr><td class="c"><span class="tag t-media">Él</span></td><td><span class="country">12 días separados · 520 €</span>Alquiler de moto por la Cordillera, gasolina, el vuelo a Manila, el bus a Baguio, alojamiento individual y comida.</td></tr>
+  </table>
+
+  <div class="why">
+    <h3>Total por persona</h3>
+    <p style="font-family:var(--display);font-size:22px;line-height:1.3;margin:12px 0 8px;color:var(--buoy)">Ella: 16.487 €<br>Él: 17.293 €</p>
+    <p>Unos 800 € de diferencia, y casi toda son sus dos cursos de buceo, el Open Water y el Advanced. Una vez sacados, esa brecha desaparece para el resto del viaje.</p>
+  </div>
+
+  <p class="flag"><b>Separarse cuesta dinero,</b> y conviene saberlo: dos habitaciones individuales salen más caras que una doble. Ese sobrecoste ya está metido en las cifras de arriba. Es el precio de que cada uno haga lo que le apetece, y son unos 170 € — barato.</p>
+
+  <p class="flag"><b>El colchón de imprevistos no es opcional.</b> Once meses dan para una avería seria de moto, un vuelo perdido, un cambio de plan por tifones o cierres de carretera, y algún susto médico con franquicia. Un 12 % es lo estándar en viajes largos, y sin él el presupuesto es una lista de deseos.</p>
+
+  
+  <p class="flag"><b>Opcional, fuera del total:</b> Sipadan, unos 300 € por cabeza. Exige Advanced Open Water y allí sí lo comprueban: con el de Filipinas, vamos los dos.</p>
+
+  <p class="flag"><b>Dónde recortar, por orden de eficacia:</b> el workaway que salga fuera de Japón y Tailandia, que no está contado — cada día ahorra entre 22 y 50 € según el país. Después, semanas en los países caros: una semana menos en Japón son 420 € y en Mongolia, unos 300. Luego el buceo de Filipinas, 1.300 € entre cursos e inmersiones de los dos. Danum Valley ya está dentro; si hiciera falta, pasar de tres noches a dos ahorra unos 240 €.</p>
+
+  <p class="flag"><b>Fiabilidad:</b> lo más incierto del cuadro son los vuelos con escala a Ulán Bator y a Sapporo, y el alquiler de las motos en Mongolia, que se ha calculado a 13 € por moto y día cuando las tarifas publicadas van de 15 a 30. Precios de 2026 para un viaje de 2027.</p>
+</section>
+
+<!-- ============ ANTES DE SALIR ============ -->
+<section class="close">
+  <h3>Antes de salir</h3>
+  <p>Los tres bloques de trámites van en documentos aparte, porque cada uno tiene su propio calendario y aquí se pisaban unos a otros.</p>
+
+  <table class="lic">
+    <tr>
+      <td class="c"><span class="tag t-alta">Urgente</span></td>
+      <td><span class="country">Vacunas</span>
+      Ninguna es obligatoria, pero varias necesitan pautas de semanas y el cuello de botella es conseguir cita. La dengue y la hepatitis A ya están puestas y la rabia tiene fecha. <b>Lo único sin cita: la médica de cabecera, para la encefalitis japonesa y la tifoidea.</b></td>
+    </tr>
+    <tr>
+      <td class="c"><span class="tag t-alta">Urgente</span></td>
+      <td><span class="country">La moto</span>
+      El A2, el permiso internacional con sello de motocicleta, el seguro con cobertura por encima de 125cc, y qué se conduce en cada país. Ojo: el permiso español es el de 1949, que no vale en Vietnam y está en duda en Mongolia.</td>
+    </tr>
+    <tr>
+      <td class="c"><span class="tag t-media">Vigilar</span></td>
+      <td><span class="country">Visados y trámites</span>
+      Pasaporte, días permitidos por país, e-visas de Filipinas, Vietnam, Mongolia y Tailandia, las tarjetas de llegada online, y las dos exenciones que caducan antes de que salgamos.</td>
+    </tr>
+  </table>
+
+  <h3>Y lo que no cabe en ninguno de los tres</h3>
+  <table class="lic">
+    <tr>
+      <td class="c"><span class="tag t-baja">Hecho</span></td>
+      <td><span class="country">Vuelo España → Manila · comprado</span>
+      21 de enero, 770 € los dos, con escala de día en Shanghái. El siguiente es Manila → Taipéi del martes 9 de marzo, en diciembre, porque lo pide el visado de Filipinas. Los demás son regionales, baratos y frecuentes: se compran sobre la marcha. A vigilar más adelante: Kota Kinabalu → Ulán Bator y Ulán Bator → Sapporo, que son rutas raras con escala.</td>
+    </tr>
+    <tr>
+      <td class="c"><span class="tag t-media">Feb–mar</span></td>
+      <td><span class="country">Reservar Sipadan, si lo queremos</span>
+      Va por rotación de operador y premia las estancias largas. Exige Advanced Open Water, que él ya tendrá desde Filipinas.</td>
+    </tr>
+    <tr>
+      <td class="c"><span class="tag t-media">Nov–dic</span></td>
+      <td><span class="country">Casa, vehículos y papeleo doméstico</span>
+      Qué hacemos con el piso, con la Rieju y los dos coches, el correo, las domiciliaciones, el móvil. Nada urgente, pero todo lleva tiempo y suele dejarse para el final.</td>
+    </tr>
+    <tr>
+      <td class="c"><span class="tag t-baja">Diciembre</span></td>
+      <td><span class="country">Dinero y tarjetas</span>
+      Tarjeta sin comisiones de cambio, una segunda de respaldo guardada aparte, avisar al banco de once meses fuera, y comprobar límites de retirada en cajero.</td>
+    </tr>
+    <tr>
+      <td class="c"><span class="tag t-baja">Septiembre 2027</span></td>
+      <td><span class="country">VPN para China</span>
+      Contratado y <b>probado</b> antes de entrar, porque desde dentro no se puede descargar.</td>
+    </tr>
+  </table>
+
+  <p class="flag"><b>Fechas de los amigos, confirmadas:</b> están en Taiwán de marzo a mayo — él trabajando en Ruifang durante marzo y luego los dos en Taipéi. Llegamos el 9 de marzo, así que pillamos tres semanas de su mes en Ruifang y, si queremos, abril entero con ellos en Taipéi.</p>
+</section>
+
+<!-- ============ CIERRE ============ -->
+<section class="close">
+  <h3>Por qué este orden y no otro</h3>
+  <ol class="reasons">
+    <li><b>El clima manda.</b> Mongolia solo existe en verano. El norte de Vietnam solo en primavera. Filipinas solo en seco. Yunnan solo en otoño. Encajadas esas, el resto casi se coloca solo.</li>
+    <li><b>Taiwán tiene fecha impuesta.</b> Es el único tramo que no decidimos nosotros — y marzo resulta ser además su segunda mejor época del año. Suerte.</li>
+    <li><b>La dificultad es progresiva.</b> Filipinas y Taiwán fáciles, Vietnam conducción real, Borneo respiro, Mongolia el pico, Japón la recompensa, Yunnan bajada suave. Ni empezamos por lo más duro ni terminamos agotados.</li>
+    <li><b>Hay descansos programados.</b> Borneo y Japón están puestos justo donde harán falta.</li>
+    <li><b>Termina bajando, no subiendo.</b> Semana de descompresión en Yunnan y cinco semanas de playa barata en Tailandia. Después de once meses, el final no debería ser el pico.</li>
+    <li><b>Once meses, no doce.</b> Japón es la variable: si sobra presupuesto se estira, y si falta, es lo primero que se recorta.</li>
+  </ol>
+
+  <h3>Lo que queda abierto</h3>
+  <p>Lo que hay que decidir entre los dos. Ordenado por cuándo corre prisa.</p>
+  <ul class="open">
+    <li><b>Danum Valley: escribir al centro en diciembre</b> para confirmar el precio de tres noches a finales de mayo, con traslado y guía, y reservar en febrero o marzo.</li>
+    <li><b>Borneo: cuántos días en Semporna.</b> Con todo lo demás quedan 10–13 noches, y es mucho para el pueblo. O más días en Kundasang, o unos días en la costa de Kudat, o acortar Borneo.</li>
+    <li><b>Vietnam: Ha Giang para ella.</b> Decidido ir en dos 50 cc. Queda por ver si en Ha Giang ella conduce o va con <i>easy rider</i>, según cómo se vea con la moto en abril.</li>
+    <li><b>Mongolia: el carné, en diciembre.</b> Preguntar por escrito a la aseguradora, junto con lo de las 50 cc de Vietnam, si cubre la moto en Mongolia con el permiso español, citando la ficha de Exteriores. Si dice que no, Mongolia pasa a furgoneta con conductor, autobús y caballo, por un coste parecido.</li>
+    <li><b>Workaway: dónde.</b> Los 35 días contados están en Japón y Tailandia, donde es ilegal. Tres opciones: asumir el riesgo, pasarlos a Taiwán y Filipinas, o quitarlos y sumar unos 1.400&nbsp;€.</li>
+    <li><b>Filipinas: Bicol y los tiburones ballena.</b> Ahora va al final, del 1 al 8 de marzo. A primeros de febrero, mirar cómo va la temporada de Donsol, y si va mal, Pintuyan en los días de Visayas. A finales de febrero, el boletín del Mayón.</li>
+    <li><b>Mongolia: el Naadam de Tsetserleg.</b> Cuadrar la ruta para estar allí sobre el 10 de julio. Confirmar la fecha exacta en primavera.</li>
+    <li><b>China: visado o exención.</b> Si en diciembre China no ha renovado la exención, el visado L se pide en Tokio en septiembre, como turistas con el sello de entrada de Japón. Con visado quizá podamos estar más de 30 días.</li>
+    <li><b>La escala en Tokio de abril,</b> de Taipéi a Hanói, para comprar la TC-1 antes. Pendiente de hablarlo.</li>
+    <li><b>El A2.</b> Sigue siendo la única fecha límite dura: de él depende ir con una moto o con dos en Taiwán y la Cordillera. Ya no hace posible el viaje, pero sí lo cambia.</li>
+  </ul>
+</section>
+
+</div>
+</body>
+</html>

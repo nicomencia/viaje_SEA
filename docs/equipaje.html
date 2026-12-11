@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Equipaje &mdash; un año por Asia</title>
+<style>
+  :root{
+    --ink:#0C1B2A; --bone:#ECE4D2; --dim:#93A6B6;
+    --buoy:#E4573D; --sea:#6FC0B4; --rule:rgba(236,228,210,.14);
+    --display:'Palatino Linotype','Book Antiqua',Palatino,'Iowan Old Style',Georgia,serif;
+    --body:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',sans-serif;
+    --mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--ink);color:var(--bone);font-family:var(--body);
+    font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:660px;margin:0 auto;padding:0 20px 70px}
+  header{padding:52px 0 26px;border-bottom:1px solid var(--rule)}
+  .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--sea);margin:0 0 16px}
+  h1{font-family:var(--display);font-weight:400;font-size:clamp(32px,8vw,46px);
+    line-height:1.08;margin:0 0 14px;letter-spacing:-.01em}
+  .lede{font-size:16px;color:var(--dim);margin:0}
+  section{padding:32px 0;border-bottom:1px solid var(--rule)}
+  section:last-child{border-bottom:none}
+  h2{font-family:var(--display);font-weight:400;font-size:clamp(23px,6vw,28px);
+    line-height:1.15;margin:0 0 12px}
+  h3{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--sea);margin:22px 0 4px}
+  p{margin:0 0 12px}
+  .tag{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;
+    display:inline-block;padding:3px 7px;border-radius:2px}
+  .t-si{background:var(--buoy);color:#0C1B2A;font-weight:700}
+  .t-no{background:rgba(236,228,210,.1);color:var(--dim)}
+  .t-alli{background:rgba(111,192,180,.18);color:var(--sea)}
+  .ck{width:100%;border-collapse:collapse;margin:2px 0 10px;font-size:15px}
+  .ck td{padding:9px 0;border-top:1px solid var(--rule);vertical-align:top}
+  .ck tr:first-child td{border-top:none}
+  .ck .num{width:30px;font-family:var(--mono);font-size:11px;color:var(--dim);padding-top:12px}
+  .ck .it{padding-right:12px}
+  .ck .it span{display:block;color:var(--dim);font-size:13.5px;margin-top:1px}
+  .ck .st{width:88px;text-align:right;white-space:nowrap}
+  @media(max-width:520px){.ck td{padding:7px 0}.ck .num{width:26px}.ck .st{width:76px}}
+  .key{background:rgba(228,87,61,.12);border-left:2px solid var(--buoy);
+    padding:12px 16px;margin:14px 0;font-size:15px}
+  .key b{color:var(--bone)}
+  ul{margin:0 0 12px;padding-left:20px} li{margin-bottom:6px}
+  .filt{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 4px;position:sticky;top:0;z-index:5;
+    background:var(--ink);padding:10px 0;border-bottom:1px solid var(--rule)}
+  .filt button{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+    background:transparent;color:var(--dim);border:1px solid var(--rule);border-radius:2px;
+    padding:7px 10px;cursor:pointer}
+  .filt button[aria-pressed="true"]{background:var(--bone);color:var(--ink);border-color:var(--bone);font-weight:700}
+  .filt .cnt{margin-left:4px;opacity:.7}
+  .hid{display:none}
+  h3.sub{color:var(--dim);padding-left:12px;border-left:2px solid var(--rule)}
+  .subnote{font-size:13.5px;color:var(--dim);margin:2px 0 4px 14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="eyebrow">Un año por Asia · salida 21 de enero</p>
+  <h1>Equipaje</h1>
+  <p class="lede">Once meses, ocho países. Una semana de ropa y lavar por el camino.</p>
+  <p class="lede" style="color:var(--dim)">Pensado para el plan principal, con Japón en primavera y Mongolia en junio. Hay frío en dos tramos, de finales de marzo a mediados de julio y en octubre en Yunnan, más las noches frescas de Gansu y Qinghai a 3.000 m en pleno verano. El resto, calor. Lo que falta para el frío se compra en Japón, no en España.</p>
+</header>
+
+<section>
+  <h2>La lista</h2>
+  <div class="filt" role="group" aria-label="Filtrar la lista">
+    <button type="button" data-f="todo" aria-pressed="true">Todo<span class="cnt"></span></button>
+    <button type="button" data-f="tengo" aria-pressed="false">Tengo<span class="cnt"></span></button>
+    <button type="button" data-f="falta" aria-pressed="false">Me falta<span class="cnt"></span></button>
+    <button type="button" data-f="espana" aria-pressed="false">Antes de salir<span class="cnt"></span></button>
+    <button type="button" data-f="camino" aria-pressed="false">Por el camino<span class="cnt"></span></button>
+  </div>
+  <h3>MOCHILAS</h3>
+  <table class="ck">
+    <tr><td class="num">1</td><td class="it"><b>Cubos de embalaje Osprey · 3</b></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">2</td><td class="it"><b>Bolsas estancas Decathlon · 2</b><span>para los días de moto y las barcas</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">3</td><td class="it"><b>Osprey Farpoint Trek 55 · con el 30 %</b><span>comprarla en diciembre y hacer la prueba de carga con todo: si no cierra con holgura, cambiarla por la 75. El único tramo justo es de Hokkaido a Mongolia, con el saco de dormir y la chaqueta de moto, y ahí el saco va por fuera en una bolsa de compresión. Las Trek traen la Aircover, que hace de funda para facturar y de cubremochilas: no hay que comprar ninguna, y en la moto va encima de la mochila</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">4</td><td class="it"><b>Osprey Daylite Plus 20</b><span>unos 56 € con el 30 %. La de diario y la de cabina, que en Asia va con 7 kg. Se engancha delante de la Trek en los traslados</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+  </table>
+
+  <h3>CAMISETAS · 8</h3>
+  <table class="ck">
+    <tr><td class="num">5</td><td class="it"><b>Salomon técnica fina</b><span>la que seca más rápido: se lava por la noche y está seca por la mañana. La Arc’teryx, que hace lo mismo, se queda en casa</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">6</td><td class="it"><b>Under Armour con la espalda de rejilla</b><span>la más ventilada: para el calor húmedo de Filipinas, Borneo y Vietnam, el trekking y la moto</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">7</td><td class="it"><b>Under Armour manga corta, la más de vestir</b><span>técnica pero presentable: para las ciudades de Japón y Taiwán</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">8</td><td class="it"><b>Under Armour térmica de manga larga</b><span>para dormir con frío y debajo de todo: Shanghái, Sagada, Hokkaido, Mongolia, Qinghai y Yubeng</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">9</td><td class="it"><b>Licra de surf Fitplanet · manga larga · 42 €</b><span>para el agua: snorkel, barcas y playa. Espalda y brazos tapados al sol sin depender de la crema</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">10</td><td class="it"><b>Camiseta de vestir</b></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">11</td><td class="it"><b>Camiseta de vestir</b></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">12</td><td class="it"><b>Simond Merino Fresh · manga corta · 24,99 €</b><span>una talla más, el corte es ajustado. La que aguanta varios días sin oler: Mongolia, trenes en China y Yubeng</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+  </table>
+
+  <h3>CAMISA · 1</h3>
+  <table class="ck">
+    <tr><td class="num">13</td><td class="it"><b>Forclaz Travel 900 · 40 €</b><span>UPF 50 y secado rápido, una talla más. La manga larga para el sol fuera del agua: moto en Filipinas y Vietnam, barcas y Borneo</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+  </table>
+
+  <h3>PANTALONES · 6</h3>
+  <table class="ck">
+    <tr><td class="num">14</td><td class="it"><b>COS de vestir</b><span>ya está viejo: cuando haga falta, otro por el camino</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">15</td><td class="it"><b>Gramicci × And Wander cortos</b></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">16</td><td class="it"><b>Gramicci ultraligeros cortos</b><span>no ocupan nada. De nailon, como los Nylon Packable G-Short: hacen de segundo bañador y secan rápido</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">17</td><td class="it"><b>Bañador Nabaiji corto</b><span>en lugar del Pop Trading. Ligero y casi no ocupa; el slip de malla tarda un poco más en secar, así que mejor para la piscina, la playa y los días de ciudad que para un día entero en barca</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">18</td><td class="it"><b>Bañador Decathlon 500 · 18″</b><span>el que antes seca de los que tengo. Los demás de playa se quedan en casa</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">19</td><td class="it"><b>Gramicci Nylon Paneled Trek Pant · ~113 €</b><span>en Oliunid. Nailon que repele el agua, pierna ancha para la malla debajo, para la moto, la montaña y la selva de Borneo con los calcetines antisanguijuelas por encima</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+  </table>
+
+  <h3>ABRIGO · 5</h3>
+  <table class="ck">
+    <tr><td class="num">20</td><td class="it"><b>Forro fino Arc’teryx con capucha</b></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">21</td><td class="it"><b>Chaleco de plumas plegable</b></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">22</td><td class="it"><b>Arc’teryx Gamma</b><span>softshell viejo que ocupa poco. Para Taiwán, con paraguas si llueve en serio, y para el viento en moto. Va justa: debajo solo cabe una camiseta o el forro</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">23</td><td class="it"><b>Chaqueta impermeable ligera</b><span>en Workman, en Japón, en conjunto con el pantalón de lluvia: sirve para la primavera japonesa, encima de la chaqueta de moto en Mongolia y en Yunnan. Ancha, para poder meter el forro y el chaleco debajo. La Beta SV se queda en casa: pesa, abulta y es demasiado para once meses en los que haría falta dos</span></td><td class="st"><span class="tag t-alli">Japón</span></td></tr>
+    <tr><td class="num">24</td><td class="it"><b>Plumas de abrigo</b><span>para Shangri-La y Deqin</span></td><td class="st"><span class="tag t-alli">Lijiang</span></td></tr>
+  </table>
+
+  <h3>INTERIOR · 16</h3>
+  <table class="ck">
+    <tr><td class="num">25</td><td class="it"><b>5 calzoncillos de algodón</b></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">26</td><td class="it"><b>2 calzoncillos Under Armour de deporte</b><span>para los días largos de calor, trekking y moto: secan rápido y no rozan</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">27</td><td class="it"><b>5 pares de calcetines normales</b></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">28</td><td class="it"><b>2 pares de calcetines de trekking</b></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">29</td><td class="it"><b>Malla térmica fina</b><span>la más ligera de las de esquí</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">30</td><td class="it"><b>Calcetines impermeables Sealskinz Wiveton · ~23 €</b><span>en vez de zapatillas con membrana, para los días frescos de lluvia: el norte de Taiwán, Japón, Gansu y Qinghai, la nieve de Yubeng y la moto en Mongolia. Probarlos con las Cadí cuesta abajo, que no aprieten los dedos, y llevar el puño por dentro del pantalón</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+  </table>
+
+  <h3>COMPLEMENTOS · 4</h3>
+  <table class="ck">
+    <tr><td class="num">31</td><td class="it"><b>Buff Insect Shield</b><span>repelente integrado y UPF50</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">32</td><td class="it"><b>Gorra Buff Military · L/XL</b></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">33</td><td class="it"><b>Gafas Decathlon Roadr 100 · categoría 3</b><span>para conducir y el día a día. Envolventes, contra el polvo y los bichos en la moto. Probarlas con un casco abierto. Si se rayan o se pierden, se reponen baratas por el camino</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">34</td><td class="it"><b>Gafas Decathlon Explore 500 · categoría 4, polarizadas · 40 €</b><span>para barcas, playa y la nieve de Yubeng. No son legales para conducir: en moto, las Roadr</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+  </table>
+
+  <h3>CALZADO · 4</h3>
+  <table class="ck">
+    <tr><td class="num">35</td><td class="it"><b>NNormal Cadí · normales, sin GORE-TEX</b><span>llevar las que tengo y reponerlas por el camino cuando se gasten, también normales: más blandas, más frescas y secan antes. La mayor parte del viaje es calor, y para los pocos días fríos y mojados van los calcetines impermeables</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">36</td><td class="it"><b>Teva Hurricane XLT3</b><span>el calzado por defecto en Filipinas, Borneo (menos la selva), Vietnam y Tailandia. En Yellowshop con el descuento, 36–47 €. Domarlas antes de salir, dentro del plazo de devolución de la tienda</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">37</td><td class="it"><b>Chanclas</b><span>para duchas, alojamientos y barcos. No hace falta llevarlas</span></td><td class="st"><span class="tag t-alli">Filipinas</span></td></tr>
+    <tr><td class="num">38</td><td class="it"><b>Calcetines antisanguijuelas</b><span>para la selva de Danum y el Kinabatangan, por encima del pantalón y con las Cadí. Se compran allí, en Sabah</span></td><td class="st"><span class="tag t-alli">Borneo</span></td></tr>
+  </table>
+
+  <h3>DORMIR · 5</h3>
+  <table class="ck">
+    <tr><td class="num">39</td><td class="it"><b>Camiseta vieja y cortos</b></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">40</td><td class="it"><b>Saco sábana de seda Forclaz MT500 · 45 €</b><span>110 g y medio litro. Seda porque la mayor parte del viaje es calor: es barrera de higiene, no abrigo. Delicada, cuidado al meterse</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">41</td><td class="it"><b>Tapones de espuma · caja de 20 pares, ~5 €</b><span>los que más atenúan y se tiran cuando se ensucian, que con humedad pasa rápido. Para buses nocturnos, trenes y dormitorios. Antifaz solo si lo echas de menos</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">42</td><td class="it"><b>Mosquitera de Decathlon para 2 personas · 24 €</b><span>la compartimos. Para los alojamientos sencillos de Filipinas, Borneo, Vietnam y Tailandia donde la ventana no cierra bien o no hay mosquitera en la cama. Va con cuerda para colgarla</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">43</td><td class="it"><b>Saco de dormir · de segunda mano</b><span>para dormir en el coche en Hokkaido, a finales de mayo y en junio, con noches de unos 5 °C, y en la tienda en Mongolia en vez de alquilarlo. Que aguante unos 0–5 °C. Tiendas de segunda mano o Workman, unos 3.000–6.000 yenes. Se deja o se vende en Ulán Bator antes de China: allí se duerme en hoteles</span></td><td class="st"><span class="tag t-alli">Japón</span></td></tr>
+  </table>
+
+  <h3>MOTO · 5</h3>
+  <table class="ck">
+    <tr><td class="num">44</td><td class="it"><b>Guantes de enduro con protección</b><span>los de casa. Ocupan poco y sirven desde la Cordillera y Taiwán hasta Mongolia y Vietnam, así que no hace falta comprar los de Workman</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">45</td><td class="it"><b>Casco</b><span>en Filipinas y en Mongolia va con la moto alquilada; en Vietnam, uno barato en Hanoi para las 50 cc</span></td><td class="st"><span class="tag t-alli">Filipinas</span></td></tr>
+    <tr><td class="num">46</td><td class="it"><b>Chaqueta con protecciones</b><span>Workman en Japón, antes de Mongolia. Se deja al vender las motos en Hanoi</span></td><td class="st"><span class="tag t-alli">Japón</span></td></tr>
+    <tr><td class="num">47</td><td class="it"><b>Calzado de moto para Mongolia · por decidir</b><span>las Cadí apenas protegen el tobillo, y son casi cuatro semanas de pista. Mirar botas o botines en Japón (Workman o segunda mano), o preguntar si las empresas de Ulán Bator las alquilan con la moto</span></td><td class="st"><span class="tag t-alli">Japón</span></td></tr>
+    <tr><td class="num">48</td><td class="it"><b>Pantalón de lluvia</b><span>Workman en Japón, en conjunto con la chaqueta impermeable: tiene ropa de lluvia barata pensada para moto. En Mongolia llueve en verano, y con varias horas sobre la moto unos pantalones mojados son lo peor</span></td><td class="st"><span class="tag t-alli">Japón</span></td></tr>
+  </table>
+
+  <h3>DOCUMENTOS · 10</h3>
+  <table class="ck">
+    <tr><td class="num">49</td><td class="it"><b>Pasaporte</b><span>caduca en 2030</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">50</td><td class="it"><b>Carné de conducir español</b><span>el permiso internacional solo vale junto con él</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">51</td><td class="it"><b>Tarjeta CaixaBank · débito</b><span>la de reserva, por si falla Revolut: cobra más fuera, así que solo para emergencias. Avisar al banco de once meses fuera y guardarla separada de las Revolut</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">52</td><td class="it"><b>Candado ABUS Combiflex TravelGuard 70</b><span>cable de 72 cm con combinación. Disuasorio, que es todo lo que hace falta para bodegas de bus y consignas</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">53</td><td class="it"><b>Permiso internacional de conducir</b><span>en la DGT en la primera quincena de enero, con el sello A de moto</span></td><td class="st"><span class="tag t-si">Preparar</span></td></tr>
+    <tr><td class="num">54</td><td class="it"><b>Cartilla de vacunación internacional</b><span>completa con la encefalitis de diciembre y el dengue del 19 de enero</span></td><td class="st"><span class="tag t-si">Preparar</span></td></tr>
+    <tr><td class="num">55</td><td class="it"><b>Póliza del seguro True Traveller</b><span>contratar en diciembre. La tarjeta en la cartera del móvil y el teléfono de AXA, +44 20 7985 7446</span></td><td class="st"><span class="tag t-si">Preparar</span></td></tr>
+    <tr><td class="num">56</td><td class="it"><b>Copias de todo</b><span>en la nube y en papel, guardadas aparte del original</span></td><td class="st"><span class="tag t-si">Preparar</span></td></tr>
+    <tr><td class="num">57</td><td class="it"><b>Tarjetas Revolut · débito y crédito</b><span>la de crédito, para la fianza del coche en Hokkaido y de los alquileres que no aceptan débito. Volver a activar Premium durante el viaje: el plan gratuito son 1.000 €/mes de cambio y 200 € de cajero, y los superamos el primer mes. Avisar también de once meses fuera</span></td><td class="st"><span class="tag t-si">Preparar</span></td></tr>
+    <tr><td class="num">58</td><td class="it"><b>Unos cientos de dólares en efectivo</b><span>guardados aparte: el comodín para cuando fallan las tarjetas</span></td><td class="st"><span class="tag t-si">Preparar</span></td></tr>
+  </table>
+
+  <h3>ELECTRÓNICA · 17</h3>
+  <table class="ck">
+    <tr><td class="num">59</td><td class="it"><b>Google Pixel 10a</b><span>con la carcasa MAG del Quad Lock puesta todo el viaje</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">60</td><td class="it"><b>iPhone 12 mini · de repuesto</b><span>en el fondo de la mochila. Si roban o se rompe el Pixel, sigue habiendo mapas, WhatsApp y la app del banco. Que la cámara esté rota da igual</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">61</td><td class="it"><b>Cargador Anker de 45 W</b><span>el de viaje, que ocupa poco. Da para el móvil, la batería y la Switch, de uno en uno</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">62</td><td class="it"><b>Cables USB-C · 2</b><span>uno para cargar y otro de repuesto, que es lo primero que se pierde</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">63</td><td class="it"><b>Cable Lightning</b><span>para el iPhone</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">64</td><td class="it"><b>Cable micro-USB</b><span>para el Kindle</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">65</td><td class="it"><b>Anker PowerCore 20K II · 20.000 mAh</b><span>74 Wh y dos puertos. Siempre en cabina, nunca facturada</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">66</td><td class="it"><b>Auriculares CMF Buds Pro 2</b><span>para vuelos, buses nocturnos y trenes</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">67</td><td class="it"><b>Kindle Oasis</b><span>es resistente al agua, así que también vale para la playa y las barcas</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">68</td><td class="it"><b>Nintendo Switch OLED</b><span>para vuelos, buses nocturnos, la travesía de Palawan y las noches largas de voluntariado. Guardarla en una bolsa estanca con sílica gel — la humedad del trópico es dura con la electrónica. Y no dejarla a la vista en dormitorios</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">69</td><td class="it"><b>Quad Lock · soporte de tubo de espejo y elevador de 20 mm</b><span>31,50 € y 10,50 €. Vale para todas las motos con espejo; el elevador lo saca por encima del manillar si hace falta</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">70</td><td class="it"><b>Quad Lock · amortiguador de vibraciones</b><span>17,50 €. La pieza que protege la cámara del Pixel, la que se rompió en el iPhone</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">71</td><td class="it"><b>Quad Lock · carcasa MAG del Pixel 10a</b><span>35 €. Va puesta todo el viaje</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">72</td><td class="it"><b>Frontal Simond UL500 USB</b><span>se recarga desde la batería externa. En Mongolia hay días sin enchufe: usar el modo bajo, que sobra para moverse por un ger</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">73</td><td class="it"><b>MicroSD SanDisk Pikachu de 256 GB</b><span>la de licencia oficial de Switch. Con los 64 GB de la consola caben 20–30 juegos. <b>Llenarla de juegos antes de salir</b>, con wifi de casa. Si se llena por el camino, archivar juegos (la partida se queda) y volver a bajarlos con el wifi de un buen hotel</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">74</td><td class="it"><b>Adaptador universal Skross · 25–35 €</b><span>cinco tipos de enchufe en ocho países. Con fusible, que los genéricos baratos no llevan</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">75</td><td class="it"><b>Comunicador satélite · alquilar en Ulán Bator</b><span>unos 25 días de 334, así que no compensa comprarlo. El SOS del Pixel no vale: solo cubre EE. UU., Canadá, Europa y Australia, y es solo emergencias, sin mensajes a contactos</span></td><td class="st"><span class="tag t-alli">Mongolia</span></td></tr>
+  </table>
+
+  <h3>SALUD · 6</h3>
+  <table class="ck">
+    <tr><td class="num">76</td><td class="it"><b>Sawyer Point One Squeeze</b><span>con dos bolsas. Sobre todo para Mongolia</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">77</td><td class="it"><b>Katadyn Micropur Forte · 50 pastillas</b><span>respaldo del filtro</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">78</td><td class="it"><b>Toalla de microfibra Decathlon</b><span></span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">79</td><td class="it"><b>Protección solar alta</b><span>un bote desde casa y reponer allí. Para el mar, sin oxibenzona ni octinoxato: en los parques marinos de Tailandia están prohibidas, y dañan el coral</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">80</td><td class="it"><b>Repelente Autan Ultra Max · DEET 50 % · 10 €</b><span>10 h contra mosquitos, 5 h contra garrapatas. <b>El DEET ataca los plásticos</b>: no tocar gafas ni pantalla con las manos recién puestas. Solar primero y esperar 30 min. Un bote y reponer en farmacias asiáticas, más baratas</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">81</td><td class="it"><b>Lágrimas artificiales sin conservantes · 60–90 monodosis</b><span>por la ICL, con aire acondicionado, viento en moto, sal y altura seca en Yunnan. Llevar también el informe de la operación y el modelo de lente en el móvil</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+  </table>
+
+  <h3 class="sub">Salud · neceser · 14</h3>
+  <table class="ck">
+    <tr><td class="num">82</td><td class="it"><b>Pasta de dientes</b></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">83</td><td class="it"><b>Desodorante</b></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">84</td><td class="it"><b>Champú</b><span>líquido, en bote de viaje rellenable</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">85</td><td class="it"><b>Gel de cuerpo</b><span>líquido, en bote de viaje rellenable</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">86</td><td class="it"><b>Gel de cara</b></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">87</td><td class="it"><b>Crema de cara de día con protección solar</b></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">88</td><td class="it"><b>Crema de cara de noche</b></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">89</td><td class="it"><b>Philips OneBlade Pro 360 · QP6552/30</b><span>perfila, recorta y afeita la barba, y repasa el pelo corto: peine de rueda de 0,4 a 10 mm, batería de unas 2 h, funda blanda y 2 cuchillas, que dan para unos 8 meses: la tercera, en Japón o Tailandia. El cable es USB-A con conector Philips: cargarla desde la batería externa o con un adaptador USB-C a USB-A. El pelo, en barberías de allí</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">90</td><td class="it"><b>Neceser colgante más grande</b><span>el North Face se queda pequeño. Osprey Transporter Toiletry Kit Large, con el 30 %: caben botes grandes y se cuelga en baños sin balda</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">91</td><td class="it"><b>Philips Sonicare 4100 · ~51 €</b><span>referencia HX4041 o HX4042: cargador de 100–240 V incluido y 21 días de batería, así que carga en todos los países con el adaptador Skross. Comprobar al comprar que la caja trae estuche de viaje</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">92</td><td class="it"><b>Cabezales Sonicare · pack de 4</b><span>con el que trae el cepillo, cubren el año entero cambiándolos cada tres meses. Cualquier cabezal Sonicare de clic vale para el 4100</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">93</td><td class="it"><b>Cortaúñas bueno</b></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">94</td><td class="it"><b>Protector labial con SPF</b><span>para el viento en moto en Mongolia y la altura de Qinghai y Yubeng</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">95</td><td class="it"><b>Botes de viaje rellenables · 3</b><span>para champú, gel y gel de cara: se rellenan de botes grandes comprados allí. Dentro de una bolsa con cierre, por si gotean</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+  </table>
+
+  <h3 class="sub">Salud · botiquín · 21</h3>
+  <p class="subnote">Montado a mano, 20–30 € y unos 400–500 g: los prefabricados vienen sin medicamentos y sobran de tiritas.</p>
+  <table class="ck">
+    <tr><td class="num">96</td><td class="it"><b>Sales de rehidratación · 20–30 sobres</b><span>lo primero que se acaba</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">97</td><td class="it"><b>Ibuprofeno</b></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">98</td><td class="it"><b>Paracetamol</b></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">99</td><td class="it"><b>Antihistamínico</b></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">100</td><td class="it"><b>Loperamida</b><span>para el estómago</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">101</td><td class="it"><b>Gel hidroalcohólico</b></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">102</td><td class="it"><b>Antiséptico · 10–15 monodosis</b><span>las curas, sobre todo por la moto</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">103</td><td class="it"><b>Gasas · 15</b></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">104</td><td class="it"><b>Apósitos no adherentes · 5–10</b></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">105</td><td class="it"><b>Esparadrapo</b></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">106</td><td class="it"><b>Tiritas · 20–30</b></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">107</td><td class="it"><b>Apósitos de ampollas · 2 cajas</b></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">108</td><td class="it"><b>Venda elástica</b></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">109</td><td class="it"><b>Suero fisiológico · 10 monodosis</b></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">110</td><td class="it"><b>Antifúngico en crema</b><span>el pie de atleta es habitual en el trópico</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">111</td><td class="it"><b>Pinzas</b><span>facturadas, nunca en cabina</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">112</td><td class="it"><b>Termómetro</b></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">113</td><td class="it"><b>Crema de aloe</b></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">114</td><td class="it"><b>Pastillas de mareo sin cafeína · 2 cajas</b><span>barcos de Palawan, la travesía a El Nido, barcas del Kinabatangan y ferries. Dan sueño: <b>no tomarlas antes de conducir</b>. Si el mareo es fuerte, preguntar a la médica de cabecera por parches de escopolamina</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">115</td><td class="it"><b>Antibiótico de viaje y medicación de malaria</b><span>los dos por la médica de cabecera, en la misma visita que la encefalitis y la tifoidea. El antibiótico es lo que evita un problema serio a 300 km de un hospital. La de malaria, solo para donde la web lo indique: Palawan en febrero y Sabah a finales de agosto</span></td><td class="st"><span class="tag t-si">Médica</span></td></tr>
+    <tr><td class="num">116</td><td class="it"><b>Acetazolamida · solo si la receta</b><span>para la altura de Qinghai y Yubeng. Preguntarlo a la médica en la cita de diciembre</span></td><td class="st"><span class="tag t-si">Médica</span></td></tr>
+  </table>
+
+  <h3>CÁMARA · 6</h3>
+  <table class="ck">
+    <tr><td class="num">117</td><td class="it"><b>Olympus mju II Zoom</b><span>cuando llegue la TC-1, a casa por correo desde Japón</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">118</td><td class="it"><b>Funda para carretes</b><span>para pasarlos por los escáneres de los aeropuertos. Aun así, pedir inspección manual: los escáneres nuevos estropean la película incluso de ISO bajo. Revelar por el camino y mandar los negativos a casa</span></td><td class="st"><span class="tag t-no">Tengo</span></td></tr>
+    <tr><td class="num">119</td><td class="it"><b>Carretes para la Olympus · enero a marzo</b><span>para Filipinas y Taiwán, hasta comprar película en Tokio a finales de marzo. Si faltan, en Taipéi hay tiendas de fotografía analógica</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">120</td><td class="it"><b>Pilas CR123A · un par</b><span>en Mongolia no se encuentran</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">121</td><td class="it"><b>Impresora térmica PeriPage A6 · 304 dpi</b><span>para imprimir fotos a la gente y para nosotros. Rollos de 57 mm, baratos y fáciles de reponer. Comprobar que es la de 304 dpi y que carga por USB-C</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">122</td><td class="it"><b>Minolta TC-1</b><span>70.000–130.000 yenes, la mitad que en Europa. Antes de pagarla: accionar los cuatro pasos del diafragma y ver que las máscaras entran centradas, que el LCD muestre todos los segmentos, y el fotómetro. Usa la misma pila CR123A que la Olympus</span></td><td class="st"><span class="tag t-alli">Japón</span></td></tr>
+  </table>
+
+  <h3>VARIOS · 5</h3>
+  <table class="ck">
+    <tr><td class="num">123</td><td class="it"><b>Cressi Big Eyes Evo · conjunto con tubo Alpha UD</b><span>probada y sella bien. Antes de estrenarla, frotar pasta de dientes por dentro del cristal dos o tres veces — la película de silicona de fábrica es lo que empaña, no la máscara</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">124</td><td class="it"><b>Cuerda de tender y jabón de lavar</b></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">125</td><td class="it"><b>Tapón de lavabo universal</b><span>disco plano de silicona que tapa cualquier desagüe, para lavar ropa a mano en lavabos sin tapón. Pocos euros, va plano entre la ropa</span></td><td class="st"><span class="tag t-si">Comprar</span></td></tr>
+    <tr><td class="num">126</td><td class="it"><b>Poncho de lluvia · 2 €</b><span>se compra allí, más útil que una chaqueta</span></td><td class="st"><span class="tag t-alli">Filipinas</span></td></tr>
+    <tr><td class="num">127</td><td class="it"><b>Espray antiosos y cascabel</b><span>para caminar en Hokkaido, como pide el plan. Se compran allí, en Montbell o similar. El espray no puede ir en el avión: dejarlo o regalarlo antes del vuelo a Ulán Bator</span></td><td class="st"><span class="tag t-alli">Japón</span></td></tr>
+  </table>
+
+</section>
+
+</div>
+<script>
+(function(){
+  var sec=document.querySelector('.filt').closest('section');
+  var rows=[].slice.call(sec.querySelectorAll('table.ck tr'));
+  function kind(r){var t=r.querySelector('.tag');if(!t)return 'tengo';
+    if(t.classList.contains('t-no'))return 'tengo';
+    if(t.classList.contains('t-alli'))return 'camino';return 'espana';}
+  rows.forEach(function(r){r.dataset.k=kind(r);});
+  function match(k,f){return f==='todo'||k===f||(f==='falta'&&k!=='tengo');}
+  var btns=[].slice.call(document.querySelectorAll('.filt button'));
+  btns.forEach(function(b){var f=b.dataset.f;
+    b.querySelector('.cnt').textContent=' '+rows.filter(function(r){return match(r.dataset.k,f);}).length;});
+  function apply(f){
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.f===f?'true':'false');});
+    rows.forEach(function(r){r.classList.toggle('hid',!match(r.dataset.k,f));});
+    [].slice.call(sec.querySelectorAll('table.ck')).forEach(function(t){
+      var any=[].slice.call(t.querySelectorAll('tr')).some(function(r){return !r.classList.contains('hid');});
+      t.classList.toggle('hid',!any);
+      var h=t.previousElementSibling; while(h&&h.tagName!=='H3'&&h.tagName!=='TABLE'){h.classList.toggle('hid',!any);h=h.previousElementSibling;} if(h&&h.tagName==='H3')h.classList.toggle('hid',!any);
+    });
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.dataset.f);});});
+})();
+</script>
+</body>
+</html>
