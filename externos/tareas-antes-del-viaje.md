@@ -1,4 +1,4 @@
-> Copia de un Claude Doc a fecha 11 de diciembre de 2026. **El que vale es el Doc**: https://claude.ai/artifact/PJfrhtHeKNZrm9FZHQE6Hr. Esta copia se rehace cada vez que se cambia el Doc.
+> Copia de un Claude Doc a fecha 17 de diciembre de 2026. **El que vale es el Doc**: https://claude.ai/artifact/PJfrhtHeKNZrm9FZHQE6Hr. Esta copia se rehace cada vez que se cambia el Doc.
 
 # Antes del viaje — tareas por fecha
 
@@ -12,7 +12,7 @@ Lo más urgente es la médica: de esa cita salen el certificado de la working ho
 
 - [ ] **Cita con la médica de cabecera, los dos**, el lunes 14 de diciembre a las 11:10: encefalitis japonesa, tifoidea en pastillas, la medicación de la malaria y el certificado médico de la working holiday.
 - [x] **Rabia, 2.ª dosis (23 de noviembre)**, llevando la cartilla para comprobar la hepatitis B.
-- [ ] **Correo a la embajada de Japón** (workingholiday@md.mofa.go.jp) con las dudas: qué fecha de viaje cuenta, fecha de emisión, cuenta conjunta, si la reserva de vuelo cuenta como billete, si otra persona puede recoger el pasaporte, la foto y el idioma.
+- [ ] **Correo a la embajada de Japón** (workingholiday@md.mofa.go.jp) con las dudas: qué fecha de viaje cuenta, fecha de emisión, cuenta conjunta, si otra persona puede recoger el pasaporte, la foto y el idioma.
 - [ ] **Descargar de la web de la embajada** la lista de verificación y los anexos A, B, C y D.
 - [x] **Comprobar los pasaportes**: vigentes al menos hasta junio de 2028 y con páginas libres. Si alguno no llega, renovarlo ya, porque hace falta para la cita del 23.
 - [x] **Caducidades**: DNI, carné de conducir y tarjetas, que ninguno caduque durante el viaje.
@@ -33,13 +33,12 @@ Es el mes más cargado: el expediente de la working holiday, el seguro y lo que 
 
 **El expediente de la working holiday**
 
-- [ ] **Certificado de saldo del banco**, cada uno, entre el 8 y el 22.
+- [ ] **Certificado de saldo del banco**, cada uno, entre el 8 y el 22. Con 4.000 € cada uno vamos por la vía sin billete de avión, así que no hace falta llevar vuelos ni reserva.
 - [ ] **Anexo A**, el formulario: en mayúsculas, firmado a mano, "N/A" en lo que no aplique.
 - [ ] **Anexo B**, el currículum.
 - [ ] **Anexo C**, el plan de viaje mes a mes, con Japón del 22 de marzo a mediados de junio.
 - [ ] **Carta de motivación**, una distinta para cada uno, de una página como mínimo.
 - [ ] **Anexo D**, la declaración de antecedentes, firmada.
-- [ ] **Reserva de vuelo sin pagar**: Kaohsiung → Fukuoka el 22 de marzo y Sapporo → Ulán Bator el 16 de junio, no antes: la salida de Mongolia es el 15 de julio, el día 30 de la exención.
 - [ ] **Encefalitis japonesa, 2.ª dosis**, una semana después de la primera.
 
 **El seguro**
@@ -137,7 +136,7 @@ Lo que hay que reservar o decidir sobre la marcha, para que no se pase.
 - [ ] **Febrero o marzo, Japón:** buscar granja en WWOOF Japón o Workaway desde el 17 de abril, escribiendo a varias a la vez y empezando por las de melocotón de Yamanashi. Contar que tenemos huerta. Que acepte parejas, comida vegetariana sin dashi y empadronarnos en su dirección.
 - [ ] **Febrero o marzo, Borneo:** Sipadan queda descartado; Mabul y Kapalai se reservan allí mismo, sin antelación.
 - [ ] **Finales de febrero, Bicol:** el boletín del Mayón antes de ir.
-- [ ] **Primavera, desde Japón:** reservar las motos de Mongolia en cuanto confirme la aseguradora; si no cubre, la furgoneta con conductor. Y el e-visa, si Mongolia no renovó la exención.
+- [ ] **Primavera, desde Japón:** reservar las motos de Mongolia en cuanto confirme la aseguradora; si no cubre, la furgoneta con conductor. Y el e-visa, si Mongolia no renovó la exención. Comprar también el vuelo Sapporo → Ulán Bator del 16 de junio, no antes: la salida de Mongolia es el 15 de julio, el día 30 de la exención.
 - [ ] **Junio, Mongolia:** entradas para la ceremonia de apertura del Naadam, que se agotan, y el tren a China de la noche del 14 de julio, que saca de Mongolia el 15, día 30 de la exención. El del 15 nos sacaría el día 31.
 - [ ] **Julio, China:** entradas de Mogao en cuanto sepamos el día, y los trenes en la app 12306, que salen 15 días antes.
 - [ ] **Agosto, China:** el vuelo a Kota Kinabalu, que es el más incierto del plan.
