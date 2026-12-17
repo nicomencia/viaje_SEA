@@ -55,7 +55,7 @@ Los HTML son autocontenidos: estilos y scripts en el mismo archivo, sin enlaces 
 
 - **Lista de tareas antes del viaje**: Claude Doc "Antes del viaje — tareas por fecha", https://claude.ai/artifact/PJfrhtHeKNZrm9FZHQE6Hr (project `b4a0a41d-808a-469c-af58-e995d5bd2efd`, nodo `fcd2b976-17cc`).
 - **Lista de Reyes** (regalos para el viaje): Claude Doc, https://claude.ai/artifact/TTMxrCeemuB1o9R6ecHBTU (project `d63bdcad-ca18-4009-9dce-ec246b5f5477`, archivo `8658c7fe-46df`, nodo `9c3940fc-8fa7`). El PDF se exporta del doc en A4.
-- **No se suben al repo** documentos con números de pasaporte u otros datos de identidad, como las tarjetas de llegada de China o los resguardos de visados.
+- **No se suben al repo** documentos con números de pasaporte u otros datos de identidad, como las tarjetas de llegada de China o los resguardos de visados. Nico los guarda en `documentacion_personal/`, que está en `.gitignore`.
 - **Al cambiar uno de los Docs**, rehacer su copia en `externos/` (exportar a markdown y guardar con la cabecera).
 
 ## El plan principal, en corto
