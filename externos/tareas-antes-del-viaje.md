@@ -33,12 +33,13 @@ Es el mes más cargado: el expediente de la working holiday, el seguro y lo que 
 
 **El expediente de la working holiday**
 
-- [ ] **Certificado de saldo del banco**, cada uno, entre el 8 y el 22. Con 4.000 € cada uno vamos por la vía sin billete de avión, así que no hace falta llevar vuelos ni reserva.
+- [ ] **Certificado de saldo del banco**, cada uno, entre el 8 y el 22.
 - [ ] **Anexo A**, el formulario: en mayúsculas, firmado a mano, "N/A" en lo que no aplique.
 - [ ] **Anexo B**, el currículum.
 - [ ] **Anexo C**, el plan de viaje mes a mes, con Japón del 22 de marzo a mediados de junio.
 - [ ] **Carta de motivación**, una distinta para cada uno, de una página como mínimo.
 - [ ] **Anexo D**, la declaración de antecedentes, firmada.
+- [ ] **Reserva de vuelo sin pagar**: como mínimo la entrada, Kaohsiung → Fukuoka el 22 de marzo, y mejor también la salida, Sapporo → Ulán Bator el 16 de junio. La embajada no exige comprar los vuelos, pero examina las solicitudes con la reserva (pregunta 16 de sus preguntas frecuentes). En una agencia de viajes esta semana, o en una web de reservas para visados el 21 o el 22, para que siga viva el 23.
 - [ ] **Encefalitis japonesa, 2.ª dosis**, una semana después de la primera.
 
 **El seguro**
