@@ -24,6 +24,7 @@ Nico y su pareja se van unos once meses por Asia, del 21 de enero al 20 de dicie
 | `docs/moto.html` | Motos por país, permisos, seguro |
 | `docs/voluntariados.html` | Voluntariados y granjas |
 | `docs/equipaje.html` | Lista de equipaje de Nico, con filtros |
+| `tramites/` | Documentos en inglés para subir a los visados, con su HTML de origen. El PDF se saca con Playwright y Edge (`channel="msedge"`). Nada con datos de identidad |
 | `presupuesto-asia.xlsx` | Presupuesto de los dos |
 | `scripts/sort_equipaje.py` | Ordena y renumera la lista de equipaje |
 | `archivo/` | Material antiguo: el primer itinerario y el script que generó el plan WH desde el de respaldo. Ya no se usan |
