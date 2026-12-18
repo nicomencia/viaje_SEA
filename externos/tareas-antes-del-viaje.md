@@ -134,7 +134,7 @@ Lo que hay que reservar o decidir sobre la marcha, para que no se pase.
 - [ ] **Primeros de febrero, Filipinas:** mirar cómo va la temporada de tiburones ballena en Donsol; si va mal, Pintuyan en los días de Visayas.
 - [ ] **Febrero, Palawan:** profilaxis de malaria para Coron y El Nido, con la medicación que receta la médica de cabecera, y mirando antes la web que nos dan.
 - [ ] **Hacia el 6 de febrero, Taiwán:** trenes de Taipéi a Hualien y Taitung, en cuanto abra la venta, 28 días antes.
-- [ ] **Febrero o marzo, Japón:** buscar granja en WWOOF Japón o Workaway desde el 17 de abril, escribiendo a varias a la vez y empezando por las de melocotón de Yamanashi. Contar que tenemos huerta. Que acepte parejas, comida vegetariana sin dashi y empadronarnos en su dirección.
+- [ ] **Febrero o marzo, Japón:** buscar granja en WWOOF Japón o Workaway desde el 17 de abril, escribiendo a varias a la vez y empezando por las de melocotón de Yamanashi. Contar que tenemos huerta. Que acepte parejas, comida vegetariana sin dashi y empadronarnos en su dirección. Y otro anfitrión en Hokkaido para la semana del 28 de mayo al 3 de junio, que acepte estancias de una semana.
 - [ ] **Febrero o marzo, Borneo:** Sipadan queda descartado; Mabul y Kapalai se reservan allí mismo, sin antelación.
 - [ ] **Finales de febrero, Bicol:** el boletín del Mayón antes de ir.
 - [ ] **Primavera, desde Japón:** reservar las motos de Mongolia en cuanto confirme la aseguradora; si no cubre, la furgoneta con conductor. Y el e-visa, si Mongolia no renovó la exención. Comprar también el vuelo Sapporo → Ulán Bator del 16 de junio, no antes: la salida de Mongolia es el 15 de julio, el día 30 de la exención.
