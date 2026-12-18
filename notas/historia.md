@@ -38,3 +38,5 @@ Siete tramos ordenados por clima: Filipinas, Vietnam, Borneo, Mongolia, Japón, 
 - **China prorroga la exención** de 30 días hasta el 31 de diciembre de 2028: las dos entradas van sin visado.
 - **Mongolia:** el tren a China sale la noche del 14 de julio, para cruzar la frontera el día 30 de la exención, y el vuelo de Sapporo tiene que ser el 16 de junio.
 - **Todo pasa a este repo.**
+- **Filipinas, con el e-Visa 9(a).** Entrar sin visado y prorrogar allí queda descartado: la prórroga es en persona y caería en los días que vamos por separado.
+- **La salida de Filipinas pasa al 7 de marzo**, con Philippine Airlines: más barato que el 6 y un día más para Bicol. Taiwán se queda en 15 días.
