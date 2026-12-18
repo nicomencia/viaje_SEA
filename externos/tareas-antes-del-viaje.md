@@ -39,7 +39,7 @@ Es el mes más cargado: el expediente de la working holiday, el seguro y lo que 
 - [ ] **Anexo C**, el plan de viaje mes a mes, con Japón del 22 de marzo a mediados de junio. Borrador hecho en español y en inglés, en documentacion\_personal/visa\_japon/: revisarlo y pasarlo a la plantilla.
 - [ ] **Carta de motivación**, una distinta para cada uno, de una página como mínimo. Borradores hechos en español y en inglés; Paula tiene que rellenar los huecos de la suya.
 - [ ] **Anexo D**, la declaración de antecedentes, firmada. Por si acaso, también el certificado oficial, en la sede del Ministerio de Justicia con Cl@ve: 3,86 €.
-- [ ] **Reserva de vuelo sin pagar**: como mínimo la entrada, Kaohsiung → Fukuoka el 22 de marzo, y mejor también la salida, Sapporo → Ulán Bator el 16 de junio. La embajada no exige comprar los vuelos, pero examina las solicitudes con la reserva (pregunta 16 de sus preguntas frecuentes). En una agencia de viajes esta semana, o en una web de reservas para visados el 21 o el 22, para que siga viva el 23.
+- [ ] **Reserva de vuelo sin pagar**: como mínimo la entrada, Kaohsiung → Naha el 22 de marzo, y mejor también la salida, Sapporo → Ulán Bator el 16 de junio. La embajada no exige comprar los vuelos, pero examina las solicitudes con la reserva (pregunta 16 de sus preguntas frecuentes). En una agencia de viajes esta semana, o en una web de reservas para visados el 21 o el 22, para que siga viva el 23.
 - [ ] **Encefalitis japonesa, 2.ª dosis**, una semana después de la primera.
 
 **El seguro**
@@ -57,7 +57,7 @@ Es el mes más cargado: el expediente de la working holiday, el seguro y lo que 
 
 **Reservas con cancelación gratis**
 
-- [ ] **Tokio, del 28 de marzo al 2 de abril, y Kioto u Osaka, del 3 al 9 de abril.** Con los cerezos se doblan los precios y se agota con dos o tres meses. Si no nos dan el visado, se cancela.
+- [ ] **Kioto, del 3 al 9 de abril, y Tokio, del 10 al 16.** Con los cerezos, en Kioto se doblan los precios y lo bueno se agota con dos o tres meses; Tokio ya va pasada la floración. Si no nos dan el visado, se cancela.
 - [ ] **Escribir al Danum Valley Field Centre**: precio de tres noches del 29 de agosto al 1 de septiembre, y avisar de que ella es vegetariana.
 
 ## El 23 de diciembre y final de año
@@ -83,7 +83,7 @@ El permiso internacional va ahora y no antes, porque vale un año desde que se e
 Con el pasaporte en la mano se sabe qué plan vale, y se reserva lo que dependía del visado.
 
 - [ ] **Lunes 11 o martes 12: recoger los pasaportes** en la embajada, de 14:15 a 16:15, sin cita. Si la embajada lo permite, puede recogerlos otra persona con autorización.
-- [ ] **Con el visado, comprar el vuelo Kaohsiung → Fukuoka** del 22 de marzo. Tigerair no vuela todos los días; si no hay, EVA Air o China Airlines.
+- [ ] **Con el visado, comprar el vuelo Kaohsiung → Naha** del 22 de marzo. Directo con Tigerair Taiwan, China Airlines o Thai Lion Air, unos 73 € por cabeza; si el 22 no hay, el 21.
 - [ ] **Con el visado, reservar Danum y el lodge del Kinabatangan**, y avisar de la dieta vegetariana.
 - [ ] **Si no nos dan el visado:** cancelar Tokio y Kioto y seguir con el plan de respaldo.
 - [ ] **Copias de todo** en la nube y en papel aparte: pasaportes, visados, permisos, cartillas de vacunación y pólizas. Y la copia de seguridad del móvil activada.
@@ -134,7 +134,7 @@ Lo que hay que reservar o decidir sobre la marcha, para que no se pase.
 - [ ] **Primeros de febrero, Filipinas:** mirar cómo va la temporada de tiburones ballena en Donsol; si va mal, Pintuyan en los días de Visayas.
 - [ ] **Febrero, Palawan:** profilaxis de malaria para Coron y El Nido, con la medicación que receta la médica de cabecera, y mirando antes la web que nos dan.
 - [ ] **Hacia el 6 de febrero, Taiwán:** trenes de Taipéi a Hualien y Taitung, en cuanto abra la venta, 28 días antes.
-- [ ] **Febrero o marzo, Japón:** buscar granja en WWOOF Japón o Workaway desde el 17 de abril, escribiendo a varias a la vez y empezando por las de melocotón de Yamanashi. Contar que tenemos huerta. Que acepte parejas, comida vegetariana sin dashi y empadronarnos en su dirección. Y otro anfitrión en Hokkaido para la semana del 28 de mayo al 3 de junio, que acepte estancias de una semana.
+- [ ] **Febrero o marzo, Japón:** buscar granja en WWOOF Japón o Workaway desde el 17 de abril, escribiendo a varias a la vez y empezando por las de melocotón de Yamanashi. Contar que tenemos huerta. Que acepte parejas, comida vegetariana sin dashi y empadronarnos en su dirección. Y otro anfitrión en Hokkaido para la semana del 28 de mayo al 3 de junio, que acepte estancias de una semana. Y mirar voluntariado en Okinawa, en las islas Kerama, del 22 al 28 de marzo.
 - [ ] **Febrero o marzo, Borneo:** Sipadan queda descartado; Mabul y Kapalai se reservan allí mismo, sin antelación.
 - [ ] **Finales de febrero, Bicol:** el boletín del Mayón antes de ir.
 - [ ] **Primavera, desde Japón:** reservar las motos de Mongolia en cuanto confirme la aseguradora; si no cubre, la furgoneta con conductor. Y el e-visa, si Mongolia no renovó la exención. Comprar también el vuelo Sapporo → Ulán Bator del 16 de junio, no antes: la salida de Mongolia es el 15 de julio, el día 30 de la exención.
