@@ -64,5 +64,5 @@ Filipinas 23 ene–7 mar · Taiwán 7–22 mar · Japón 22 mar–15 jun (granja
 
 ## Pendiente de redactar
 
-- **Anexo C** de la working holiday (el plan de viaje mes a mes, a partir del plan principal) y **las dos cartas de motivación**, una distinta para cada uno. La cita es el 23 de diciembre.
+- **Working holiday: revisar los borradores.** El anexo C y las dos cartas de motivación están hechos, en español y en inglés, en `documentacion_personal/visa_japon/`, fuera del repo, junto con la chuleta del anexo A, los datos del CV de Nico y la guía de la cita. Se regeneran con `_fuentes/generar.py`. Falta que los revisen y que Paula rellene los huecos de su carta. La cita es el 23 de diciembre.
 - **El correo a HC Travel** para el seguro de moto (ver `notas/seguro.md`).
