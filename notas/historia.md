@@ -40,3 +40,4 @@ Siete tramos ordenados por clima: Filipinas, Vietnam, Borneo, Mongolia, Japón, 
 - **Todo pasa a este repo.**
 - **Filipinas, con el e-Visa 9(a).** Entrar sin visado y prorrogar allí queda descartado: la prórroga es en persona y caería en los días que vamos por separado.
 - **La salida de Filipinas pasa al 7 de marzo**, con Philippine Airlines: más barato que el 6 y un día más para Bicol. Taiwán se queda en 15 días.
+- **Una semana más de voluntariado en Japón**, en Hokkaido del 28 de mayo al 3 de junio, antes de recoger el coche, que se queda en doce días. Son 34 días de voluntariado en total.
