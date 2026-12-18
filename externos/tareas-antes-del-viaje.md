@@ -1,4 +1,4 @@
-> Copia de un Claude Doc a fecha 17 de diciembre de 2026. **El que vale es el Doc**: https://claude.ai/artifact/PJfrhtHeKNZrm9FZHQE6Hr. Esta copia se rehace cada vez que se cambia el Doc.
+> Copia de un Claude Doc a fecha 18 de diciembre de 2026. **El que vale es el Doc**: https://claude.ai/artifact/PJfrhtHeKNZrm9FZHQE6Hr. Esta copia se rehace cada vez que se cambia el Doc.
 
 # Antes del viaje — tareas por fecha
 
@@ -12,7 +12,7 @@ Lo más urgente es la médica: de esa cita salen el certificado de la working ho
 
 - [ ] **Cita con la médica de cabecera, los dos**, el lunes 14 de diciembre a las 11:10: encefalitis japonesa, tifoidea en pastillas, la medicación de la malaria y el certificado médico de la working holiday.
 - [x] **Rabia, 2.ª dosis (23 de noviembre)**, llevando la cartilla para comprobar la hepatitis B.
-- [ ] **Correo a la embajada de Japón** (workingholiday@md.mofa.go.jp) con las dudas: qué fecha de viaje cuenta, fecha de emisión, cuenta conjunta, si otra persona puede recoger el pasaporte, la foto y el idioma.
+- [ ] **Correo a la embajada de Japón** (workingholiday@md.mofa.go.jp) con las dudas: el idioma del CV, el plan y la carta, la medida de la foto, si el anexo D lleva también el certificado de penales y si otra persona puede recoger el pasaporte. Está redactado en documentacion\_personal/visa\_japon/correo-embajada.txt.
 - [ ] **Descargar de la web de la embajada** la lista de verificación y los anexos A, B, C y D.
 - [x] **Comprobar los pasaportes**: vigentes al menos hasta junio de 2028 y con páginas libres. Si alguno no llega, renovarlo ya, porque hace falta para la cita del 23.
 - [x] **Caducidades**: DNI, carné de conducir y tarjetas, que ninguno caduque durante el viaje.
@@ -25,7 +25,7 @@ El certificado del banco tiene que estar emitido en los 15 días antes de la cit
 
 - [ ] **4.000 € en una cuenta a nombre de cada uno.** Si el fondo común está en una sola cuenta, pasar lo necesario antes de pedir el certificado. En el correo a la embajada, confirmar que basta con el saldo y no piden movimientos.
 - [ ] **Cita con la médica (lunes 14, 11:10):** encefalitis japonesa 1.ª dosis, tifoidea y certificado médico, fechado y sellado. Pauta de la encefalitis de 7 días. Preguntarle cuántas pastillas de malaria hacen falta para Palawan y Sabah, y si conviene llevar acetazolamida para la altura de Qinghai y Yubeng.
-- [ ] **Fotos de visado, una cada uno:** color, fondo blanco, 35 × 45 mm, papel brillante, de menos de seis meses.
+- [ ] **Fotos de visado, una cada uno:** color, fondo blanco, 35 × 45 mm, papel brillante, de menos de seis meses. Pedirla también en archivo, que sirve para el visado de Filipinas.
 
 ## Diciembre, antes de la cita del 23
 
@@ -35,10 +35,10 @@ Es el mes más cargado: el expediente de la working holiday, el seguro y lo que 
 
 - [ ] **Certificado de saldo del banco**, cada uno, entre el 8 y el 22.
 - [ ] **Anexo A**, el formulario: en mayúsculas, firmado a mano, "N/A" en lo que no aplique.
-- [ ] **Anexo B**, el currículum.
-- [ ] **Anexo C**, el plan de viaje mes a mes, con Japón del 22 de marzo a mediados de junio.
-- [ ] **Carta de motivación**, una distinta para cada uno, de una página como mínimo.
-- [ ] **Anexo D**, la declaración de antecedentes, firmada.
+- [ ] **Anexo B**, el currículum. Los datos del de Nico están ordenados en documentacion\_personal/visa\_japon/nico/. Su CV pone Barcelona y tiene que poner Asturias.
+- [ ] **Anexo C**, el plan de viaje mes a mes, con Japón del 22 de marzo a mediados de junio. Borrador hecho en español y en inglés, en documentacion\_personal/visa\_japon/: revisarlo y pasarlo a la plantilla.
+- [ ] **Carta de motivación**, una distinta para cada uno, de una página como mínimo. Borradores hechos en español y en inglés; Paula tiene que rellenar los huecos de la suya.
+- [ ] **Anexo D**, la declaración de antecedentes, firmada. Por si acaso, también el certificado oficial, en la sede del Ministerio de Justicia con Cl@ve: 3,86 €.
 - [ ] **Reserva de vuelo sin pagar**: como mínimo la entrada, Kaohsiung → Fukuoka el 22 de marzo, y mejor también la salida, Sapporo → Ulán Bator el 16 de junio. La embajada no exige comprar los vuelos, pero examina las solicitudes con la reserva (pregunta 16 de sus preguntas frecuentes). En una agencia de viajes esta semana, o en una web de reservas para visados el 21 o el 22, para que siga viva el 23.
 - [ ] **Encefalitis japonesa, 2.ª dosis**, una semana después de la primera.
 
@@ -50,8 +50,8 @@ Es el mes más cargado: el expediente de la working holiday, el seguro y lo que 
 
 **Filipinas**
 
-- [ ] **Comprar el vuelo Manila → Taipéi del sábado 6 de marzo.** Va primero, porque lo pide el visado, y vale para los dos planes.
-- [ ] **Visado 9(a) de Filipinas** en evisa.gov.ph, los dos, al menos un mes antes de volar: como muy tarde hacia el 20.
+- [x] **Vuelo Manila → Taipéi comprado el 18 de diciembre.** PR 894, domingo 7 de marzo, de 18:40 a 20:55, con maleta facturada. Vale para los dos planes.
+- [ ] **Visado 9(a) de Filipinas** en evisa.gov.ph, los dos, al menos un mes antes de volar: como muy tarde hacia el 20. Los papeles de Nico están en documentacion\_personal/visa\_filipinas/: solo falta la foto.
 - [ ] **Hotel de Manila** para las noches del 24 y el 25 de enero; las del 22 y 23 ya están en el Orchid Garden Suites.
 - [ ] **Ella: reservar la travesía en barco de Coron a El Nido**, de cuatro o cinco días, hacia el 13 de febrero. Diciembre o enero.
 
