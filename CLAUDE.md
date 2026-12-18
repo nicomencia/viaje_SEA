@@ -60,7 +60,7 @@ Los HTML son autocontenidos: estilos y scripts en el mismo archivo, sin enlaces 
 
 ## El plan principal, en corto
 
-Filipinas 23 ene–7 mar · Taiwán 7–22 mar · Japón 22 mar–15 jun (granja en Yamanashi 17 abr–13 may; voluntariado en Hokkaido 28 may–3 jun y luego en coche) · Mongolia 16 jun–15 jul (motos, Naadam; **el tren a China sale la noche del 14** para salir el día 30 de la exención) · China, Gansu y Qinghai 15 jul–14 ago (exención de 30 días, prorrogada hasta el 31 dic 2028) · Borneo/Sabah 15 ago–8 sep · Vietnam norte 9 sep–10 oct (dos 50 cc) · Yunnan 11 oct–9 nov (la última semana en Pu'er, por el café) · Tailandia 10 nov–20 dic.
+Filipinas 23 ene–7 mar · Taiwán 7–22 mar · Japón 22 mar–15 jun (entrada por Okinawa; granja en Yamanashi 17 abr–13 may; voluntariado en Hokkaido 28 may–3 jun y luego en coche) · Mongolia 16 jun–15 jul (motos, Naadam; **el tren a China sale la noche del 14** para salir el día 30 de la exención) · China, Gansu y Qinghai 15 jul–14 ago (exención de 30 días, prorrogada hasta el 31 dic 2028) · Borneo/Sabah 15 ago–8 sep · Vietnam norte 9 sep–10 oct (dos 50 cc) · Yunnan 11 oct–9 nov (la última semana en Pu'er, por el café) · Tailandia 10 nov–20 dic.
 
 ## Pendiente de redactar
 

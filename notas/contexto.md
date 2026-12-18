@@ -6,6 +6,7 @@ Lo que no es plan ni trámite pero condiciona las decisiones. Para nosotros y pa
 
 - **Del 21 de enero al 20 de diciembre de 2027, los dos.** Salimos de Madrid en el MU710, ya comprado. Vivimos en Asturias.
 - **Vivir más que viajar:** viaje lento, hostales o habitaciones baratas y comida local, sin prisa por avanzar.
+- **Pocas bases:** agrupar días en un sitio y hacer excursiones desde allí, en vez de moverse cada poco.
 - **Voluntariado tipo workaway o WWOOF** (granjas u hostales a cambio de alojamiento y comida), durante semanas, donde sea legal: en este plan, solo en Japón con la working holiday.
 - **El bienestar animal es criterio para todo el viaje.**
 - **Si los intereses no coinciden, actividades por separado.** Por ejemplo, la travesía de ella de Coron a El Nido mientras él hace la Cordillera en moto.

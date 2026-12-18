@@ -41,3 +41,4 @@ Siete tramos ordenados por clima: Filipinas, Vietnam, Borneo, Mongolia, Japón, 
 - **Filipinas, con el e-Visa 9(a).** Entrar sin visado y prorrogar allí queda descartado: la prórroga es en persona y caería en los días que vamos por separado.
 - **La salida de Filipinas pasa al 7 de marzo**, con Philippine Airlines: más barato que el 6 y un día más para Bicol. Taiwán se queda en 15 días.
 - **Una semana más de voluntariado en Japón**, en Hokkaido del 28 de mayo al 3 de junio, antes de recoger el coche, que se queda en doce días. Son 34 días de voluntariado en total.
+- **Japón entra por Okinawa**, desde Kaohsiung: el vuelo cuesta unos 73 € por cabeza frente a 180 a Fukuoka, y se ahorra la ida y vuelta a Okinawa a mitad de viaje. A cambio, la tarjeta de residente llega por correo y Tokio queda después de la floración. El orden pasa a Okinawa, Kyushu e Hiroshima, Kioto, Tokio y la granja.
